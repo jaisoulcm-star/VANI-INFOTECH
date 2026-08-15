@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | 15+ Years of IT Education | VANI INFOTECH</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.svg" />
+    <meta name="description" content="Discover Vani Infotech - Coimbatore's trusted IT training institute with 15+ years of practical coaching and 10,000+ successful alumni." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+    <!-- Master CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Site Header & Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-container">
+        <a href="index.html" class="brand-logo" id="nav-brand-logo">
+          <div class="brand-logo-icon">
+            <img src="logo.svg" alt="Vani Infotech Logo" class="brand-logo-img" width="34" height="34" />
+          </div>
+          <div class="brand-logo-text">
+            <span class="brand-logo-title">VANI</span>
+            <span class="brand-logo-sub">INFOTECH</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+          <a href="index.html" class="nav-link" id="nav-home">Home</a>
+          <a href="about.html" class="nav-link active" id="nav-about">About</a>
+          <div class="nav-item-dropdown">
+            <a href="courses.html" class="nav-link" id="nav-courses">
+              Courses <span class="nav-dropdown-arrow">▼</span>
+            </a>
+            <div class="nav-dropdown-menu">
+              <a href="courses.html?category=programming" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#FDF2F7;color:#D80075;">&lt;/&gt;</div>
+                <div>
+                  <div class="dropdown-item-title">Programming & Software</div>
+                  <div class="dropdown-item-desc">Python, Java, Full Stack, C/C++</div>
+                </div>
+              </a>
+              <a href="courses.html?category=cybersecurity" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#F5F3FF;color:#7C3AED;">🛡️</div>
+                <div>
+                  <div class="dropdown-item-title">Cybersecurity & Networking</div>
+                  <div class="dropdown-item-desc">Ethical Hacking, CCNA, CompTIA</div>
+                </div>
+              </a>
+              <a href="courses.html?category=cloud" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#F0F9FF;color:#0284C7;">☁️</div>
+                <div>
+                  <div class="dropdown-item-title">Cloud & DevOps</div>
+                  <div class="dropdown-item-desc">AWS, Azure, Docker, Kubernetes</div>
+                </div>
+              </a>
+              <a href="courses.html?category=accounting" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#ECFDF5;color:#10B981;">📊</div>
+                <div>
+                  <div class="dropdown-item-title">Accounting & Finance</div>
+                  <div class="dropdown-item-desc">Tally Prime, GST, Advanced Excel</div>
+                </div>
+              </a>
+              <div style="border-top: 1px solid var(--border-light); margin-top: 0.5rem; padding-top: 0.5rem;">
+                <a href="courses.html" style="font-size:0.8125rem;font-weight:700;color:var(--primary);display:block;text-align:center;text-decoration:none;">View All 35+ Courses →</a>
+              </div>
+            </div>
+          </div>
+          <a href="contact.html" class="nav-link" id="nav-contact">Contact Us</a>
+        </nav>
+
+        <!-- Right Action Buttons -->
+        <div class="nav-actions">
+          <a href="courses.html" class="btn btn-primary btn-sm" id="nav-explore-courses-btn">
+            Explore Courses →
+          </a>
+
+          <!-- Hamburger Button (Mobile) -->
+          <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle Menu" type="button">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer & Backdrop -->
+    <div class="mobile-nav-backdrop" id="mobile-nav-backdrop"></div>
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Menu">
+      <div class="brand-logo" style="margin-bottom: 1rem;">
+        <div class="brand-logo-icon">
+          <img src="logo.svg" alt="Vani Infotech Logo" class="brand-logo-img-sm" width="28" height="28" />
+        </div>
+        <div class="brand-logo-text">
+          <span class="brand-logo-title">VANI</span>
+          <span class="brand-logo-sub">INFOTECH</span>
+        </div>
+      </div>
+      <a href="index.html" class="mobile-nav-link">Home</a>
+      <a href="about.html" class="mobile-nav-link active">About</a>
+      <a href="courses.html" class="mobile-nav-link">Courses</a>
+      <a href="categories.html" class="mobile-nav-link">Categories</a>
+      <a href="faq.html" class="mobile-nav-link">FAQ</a>
+      <a href="contact.html" class="mobile-nav-link">Contact Us</a>
+      <div class="mobile-nav-divider"></div>
+      <a href="courses.html" class="btn btn-primary btn-block">Explore Courses →</a>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content">
+      <!-- About Header Banner -->
+      <section class="section-sm section-bg-subtle" style="border-bottom: 1px solid var(--border-light);">
+        <div class="container">
+          <div class="section-eyebrow">Established in Coimbatore</div>
+          <h1 class="section-title" style="margin-bottom: 0.5rem;">15+ Years of Educational Excellence</h1>
+          <p class="section-desc" style="max-width: 700px;">
+            Bridging the gap between traditional college academics and modern high-growth IT industry requirements.
+          </p>
+        </div>
+      </section>
+
+      <!-- Story & Mission Section -->
+      <section class="section section-bg-white" id="about-story">
+        <div class="container">
+          <div class="hero-grid" style="align-items: center;">
+            <div>
+              <div class="section-eyebrow">Our Story & Legacy</div>
+              <h2 style="font-family:var(--font-heading);font-size:2.25rem;font-weight:900;margin-bottom:1rem;color:var(--text-main);">
+                Practical, Rigorous Tech Education for Everyone
+              </h2>
+              <p style="font-size:1rem;color:var(--text-muted);line-height:1.7;margin-bottom:1rem;">
+                Founded over a decade ago in the educational and industrial hub of Coimbatore, <strong>VANI INFOTECH</strong> has trained more than 10,000 students, working professionals, and career switchers.
+              </p>
+              <p style="font-size:1rem;color:var(--text-muted);line-height:1.7;margin-bottom:1.5rem;">
+                We reject passive lecture halls. Our classrooms are organized around live coding labs, dedicated workstations, code reviews by senior developers, and capstone project building.
+              </p>
+              
+              <div style="display:grid;grid-template-columns:repeat(2, 1fr);gap:1.5rem;margin-top:1.5rem;">
+                <div style="background:var(--bg-subtle);padding:1.25rem;border-radius:var(--radius-md);">
+                  <div style="font-family:var(--font-heading);font-size:1.15rem;font-weight:800;color:var(--primary);margin-bottom:0.25rem;">Our Mission</div>
+                  <div style="font-size:0.875rem;color:var(--text-muted);line-height:1.5;">To deliver accessible, cutting-edge technical coaching that directly translates to career empowerment.</div>
+                </div>
+                <div style="background:var(--bg-subtle);padding:1.25rem;border-radius:var(--radius-md);">
+                  <div style="font-family:var(--font-heading);font-size:1.15rem;font-weight:800;color:var(--accent-emerald);margin-bottom:0.25rem;">Our Vision</div>
+                  <div style="font-size:0.875rem;color:var(--text-muted);line-height:1.5;">To be Tamil Nadu's gold standard for practical IT and digital technology training.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Stats Card -->
+            <div class="card" style="padding:2.5rem;background:var(--bg-surface);border:1px solid var(--border-light);box-shadow:var(--shadow-xl);">
+              <h3 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:900;margin-bottom:1.5rem;color:var(--text-main);">
+                Why Students Choose Us
+              </h3>
+              <ul style="display:flex;flex-direction:column;gap:1.25rem;">
+                <li style="display:flex;gap:0.75rem;align-items:flex-start;">
+                  <span style="color:var(--primary);font-size:1.25rem;line-height:1;">✦</span>
+                  <div>
+                    <strong style="display:block;font-size:0.9375rem;color:var(--text-main);">Individual PC Workstations</strong>
+                    <span style="font-size:0.875rem;color:var(--text-muted);">High-performance lab computers equipped with Kali Linux, Python, Java IDEs, Docker, and Cisco simulators.</span>
+                  </div>
+                </li>
+                <li style="display:flex;gap:0.75rem;align-items:flex-start;">
+                  <span style="color:var(--primary);font-size:1.25rem;line-height:1;">✦</span>
+                  <div>
+                    <strong style="display:block;font-size:0.9375rem;color:var(--text-main);">Certified Senior Mentors</strong>
+                    <span style="font-size:0.875rem;color:var(--text-muted);">Taught by corporate architects and seasoned instructors with 10+ years of active field practice.</span>
+                  </div>
+                </li>
+                <li style="display:flex;gap:0.75rem;align-items:flex-start;">
+                  <span style="color:var(--primary);font-size:1.25rem;line-height:1;">✦</span>
+                  <div>
+                    <strong style="display:block;font-size:0.9375rem;color:var(--text-main);">Flexible Batch Timings</strong>
+                    <span style="font-size:0.875rem;color:var(--text-muted);">Morning, evening, and weekend batches tailored for college students and working professionals.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Success Stories Section -->
+      <section class="section" id="about-success-stories" style="background:var(--bg-subtle);">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-eyebrow">SUCCESS STORIES</div>
+            <h2 class="section-title">REAL STUDENTS. REAL CAREERS.</h2>
+            <p class="section-desc">
+              Real students. Real careers launched by women, for women — empowering students with individual attention and job-ready skills at Vani Infotech.
+            </p>
+          </div>
+
+          <div class="grid-cards-3">
+            <!-- Priya K. Card -->
+            <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;padding:1.75rem;background:#ffffff;border:1px solid var(--border-light);box-shadow:var(--shadow-sm);position:relative;">
+              <div style="position:absolute;top:1.25rem;right:1.25rem;font-size:2.25rem;line-height:1;color:var(--primary);opacity:0.15;font-family:serif;">“</div>
+              
+              <div>
+                <div style="display:flex;align-items:center;gap:0.875rem;margin-bottom:1rem;">
+                  <div style="width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg, #4f46e5, #06b6d4);color:#ffffff;font-weight:800;font-size:1.05rem;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(79,70,229,0.25);">
+                    PK
+                  </div>
+                  <div>
+                    <h3 style="font-family:var(--font-heading);font-size:1.1rem;font-weight:800;margin:0;color:var(--text-main);">
+                      Priya K.
+                    </h3>
+                    <div style="display:flex;align-items:center;gap:0.4rem;margin-top:0.2rem;flex-wrap:wrap;">
+                      <span class="badge badge-primary" style="font-size:0.7rem;padding:0.15rem 0.45rem;">Tally Graduate</span>
+                      <span style="font-size:0.75rem;color:var(--text-muted);display:flex;align-items:center;gap:0.2rem;">
+                        <i class="bi bi-geo-alt"></i> Gandhimaanagar
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <div style="margin-bottom:1rem;display:inline-block;background:var(--bg-subtle);border-radius:4px;padding:0.2rem 0.55rem;font-size:0.75rem;font-weight:700;color:var(--primary);">
+                  Course: MS Office + Tally
+                </div>
+
+                <p style="font-size:0.9375rem;color:var(--text-main);line-height:1.6;font-style:italic;">
+                  "As a homemaker returning after 8 years, I was nervous. The women trainers made me comfortable. MS Office + Tally done — now working as an accountant."
+                </p>
+              </div>
+
+              <div style="margin-top:1.25rem;padding-top:0.875rem;border-top:1px dashed var(--border-light);display:flex;align-items:center;justify-content:space-between;font-size:0.75rem;color:var(--accent-emerald);font-weight:700;">
+                <span>⭐ Verified Graduate</span>
+                <span>Accountant Placement</span>
+              </div>
+            </div>
+
+            <!-- Sneha R. Card -->
+            <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;padding:1.75rem;background:#ffffff;border:1px solid var(--border-light);box-shadow:var(--shadow-sm);position:relative;">
+              <div style="position:absolute;top:1.25rem;right:1.25rem;font-size:2.25rem;line-height:1;color:var(--primary);opacity:0.15;font-family:serif;">“</div>
+              
+              <div>
+                <div style="display:flex;align-items:center;gap:0.875rem;margin-bottom:1rem;">
+                  <div style="width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg, #059669, #10b981);color:#ffffff;font-weight:800;font-size:1.05rem;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(5,150,105,0.25);">
+                    SR
+                  </div>
+                  <div>
+                    <h3 style="font-family:var(--font-heading);font-size:1.1rem;font-weight:800;margin:0;color:var(--text-main);">
+                      Sneha R.
+                    </h3>
+                    <div style="display:flex;align-items:center;gap:0.4rem;margin-top:0.2rem;flex-wrap:wrap;">
+                      <span class="badge badge-emerald" style="font-size:0.7rem;padding:0.15rem 0.45rem;">Python Full Stack</span>
+                      <span style="font-size:0.75rem;color:var(--text-muted);display:flex;align-items:center;gap:0.2rem;">
+                        <i class="bi bi-geo-alt"></i> Peelamedu
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <div style="margin-bottom:1rem;display:inline-block;background:var(--bg-subtle);border-radius:4px;padding:0.2rem 0.55rem;font-size:0.75rem;font-weight:700;color:var(--accent-emerald);">
+                  Course: Python Full Stack
+                </div>
+
+                <p style="font-size:0.9375rem;color:var(--text-main);line-height:1.6;font-style:italic;">
+                  "My parents wanted female staff for my Python training. Vani was perfect. Personal attention helped me crack my first developer interview!"
+                </p>
+              </div>
+
+              <div style="margin-top:1.25rem;padding-top:0.875rem;border-top:1px dashed var(--border-light);display:flex;align-items:center;justify-content:space-between;font-size:0.75rem;color:var(--primary);font-weight:700;">
+                <span>⭐ Verified Graduate</span>
+                <span>Developer Interview Cracker</span>
+              </div>
+            </div>
+
+            <!-- Anitha M. Card -->
+            <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;padding:1.75rem;background:#ffffff;border:1px solid var(--border-light);box-shadow:var(--shadow-sm);position:relative;">
+              <div style="position:absolute;top:1.25rem;right:1.25rem;font-size:2.25rem;line-height:1;color:var(--primary);opacity:0.15;font-family:serif;">“</div>
+              
+              <div>
+                <div style="display:flex;align-items:center;gap:0.875rem;margin-bottom:1rem;">
+                  <div style="width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg, #d97706, #f59e0b);color:#ffffff;font-weight:800;font-size:1.05rem;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(217,119,6,0.25);">
+                    AM
+                  </div>
+                  <div>
+                    <h3 style="font-family:var(--font-heading);font-size:1.1rem;font-weight:800;margin:0;color:var(--text-main);">
+                      Anitha M.
+                    </h3>
+                    <div style="display:flex;align-items:center;gap:0.4rem;margin-top:0.2rem;flex-wrap:wrap;">
+                      <span class="badge badge-amber" style="font-size:0.7rem;padding:0.15rem 0.45rem;">Design & Excel</span>
+                      <span style="font-size:0.75rem;color:var(--text-muted);display:flex;align-items:center;gap:0.2rem;">
+                        <i class="bi bi-geo-alt"></i> Peelamedu
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <div style="margin-bottom:1rem;display:inline-block;background:var(--bg-subtle);border-radius:4px;padding:0.2rem 0.55rem;font-size:0.75rem;font-weight:700;color:var(--accent-amber);">
+                  Course: Photoshop + Excel
+                </div>
+
+                <p style="font-size:0.9375rem;color:var(--text-main);line-height:1.6;font-style:italic;">
+                  "I run a boutique and needed Photoshop + Excel. Flexible timings and patient instructors made it possible without disturbing my schedule."
+                </p>
+              </div>
+
+              <div style="margin-top:1.25rem;padding-top:0.875rem;border-top:1px dashed var(--border-light);display:flex;align-items:center;justify-content:space-between;font-size:0.75rem;color:var(--accent-amber);font-weight:700;">
+                <span>⭐ Verified Graduate</span>
+                <span>Boutique Business Upskill</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Page Booster (ABOUT Mandatory) -->
+      <section class="container">
+        <div class="page-booster" id="about-page-booster">
+          <div class="page-booster-inner">
+            <h2 class="page-booster-title">Why Learn With Vani Infotech?</h2>
+            <p class="page-booster-desc">
+              Experience the difference of dedicated mentors, guaranteed lab hours, and comprehensive career coaching. Visit our campus in Peelamedu, Coimbatore or explore courses online.
+            </p>
+            <div class="page-booster-actions">
+              <a href="courses.html" class="btn btn-primary btn-lg" id="booster-about-explore">
+                Explore All Courses →
+              </a>
+              <a href="contact.html" class="btn btn-outline-white btn-lg" id="booster-about-contact">
+                Contact Campus Advisors
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer" id="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand-logo">
+              <div class="brand-logo-icon">
+                <img src="logo.svg" alt="Vani Infotech Logo" class="brand-logo-img" width="34" height="34" style="background:#ffffff;padding:2px;border-radius:6px;" />
+              </div>
+              <div class="brand-logo-text">
+                <span class="brand-logo-title" style="color:#ffffff;">VANI <span style="color:var(--primary);">INFOTECH</span></span>
+                <span class="brand-logo-sub" style="color:rgba(255,255,255,0.6);">Coimbatore, India</span>
+              </div>
+            </div>
+            <p class="footer-brand-desc">
+              Empowering students and professionals with industry-ready technical education, hands-on labs, and recognized certifications since 2010.
+            </p>
+            <a href="https://maps.google.com/?q=Gandhimaanagar+Peelamedu+Coimbatore" target="_blank" rel="noopener noreferrer" style="font-size:0.875rem;color:rgba(255,255,255,0.75);margin-bottom:1rem;display:inline-block;text-decoration:none;transition:color 0.15s ease;" onmouseover="this.style.color='#ffffff'" onmouseout="this.style.color='rgba(255,255,255,0.75)'" title="Navigate to Vani Infotech in Google Maps">
+              📍 Gandhimaanagar, Peelamedu (North), Coimbatore, Tamil Nadu, India ↗
+            </a>
+
+            <!-- Social Media & Messaging Links -->
+            <div class="footer-social-links">
+              <a href="https://www.instagram.com/vani_infotech_vit?igsh=NHo0dHRhcG0ycXl1" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-instagram" title="Follow us on Instagram" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/vani-infotech-01303a370/" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-linkedin" title="Connect on LinkedIn" aria-label="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="https://www.youtube.com/@vaniinfotechvit" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-youtube" title="Watch on YouTube" aria-label="YouTube">
+                <i class="bi bi-youtube"></i>
+              </a>
+              <a href="https://wa.me/919150999566" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-whatsapp" title="Chat on WhatsApp" aria-label="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Navigation</h4>
+            <ul class="footer-links">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="courses.html" class="footer-link">All Courses</a></li>
+              <li><a href="categories.html" class="footer-link">Learning Tracks</a></li>
+              <li><a href="register.html" class="footer-link">Course Enrollment</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Company</h4>
+            <ul class="footer-links">
+              <li><a href="about.html" class="footer-link">About Us</a></li>
+              <li><a href="faq.html" class="footer-link">FAQ & Help</a></li>
+              <li><a href="contact.html" class="footer-link">Contact Support</a></li>
+              <li><a href="register.html" class="footer-link">New Enrollment</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Contact Us</h4>
+            <p style="font-size:0.875rem;color:rgba(255,255,255,0.7);margin-bottom:0.75rem;">
+              📞 <a href="tel:+919150999566" style="color:inherit;text-decoration:none;">+91 91509 99566</a>
+            </p>
+            <p style="font-size:0.875rem;color:rgba(255,255,255,0.7);margin-bottom:1rem;">
+              ✉️ <a href="mailto:vaniinfotechvit@gmail.com" style="color:inherit;text-decoration:none;">vaniinfotechvit@gmail.com</a>
+            </p>
+            <a href="contact.html" class="btn btn-primary btn-sm btn-block">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div>© 2026 VANI INFOTECH. All rights reserved. Built as a high-performance static website.</div>
+          <div>Coimbatore, Tamil Nadu, India</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Action Button -->
+    <a href="https://wa.me/919150999566" target="_blank" rel="noopener noreferrer" class="floating-whatsapp-btn" title="Chat directly on WhatsApp" aria-label="Chat directly on WhatsApp">
+      <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Master Vanilla JS -->
+    <script type="module" src="./js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact & Campus Location | VANI INFOTECH</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.svg" />
+    <meta name="description" content="Contact Vani Infotech in Peelamedu, Coimbatore. Reach our academic counseling desk, request a campus tour, or ask course queries." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+    <!-- Master CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Site Header & Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-container">
+        <a href="index.html" class="brand-logo" id="nav-brand-logo">
+          <div class="brand-logo-icon">
+            <img src="logo.svg" alt="Vani Infotech Logo" class="brand-logo-img" width="34" height="34" />
+          </div>
+          <div class="brand-logo-text">
+            <span class="brand-logo-title">VANI</span>
+            <span class="brand-logo-sub">INFOTECH</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+          <a href="index.html" class="nav-link" id="nav-home">Home</a>
+          <a href="about.html" class="nav-link" id="nav-about">About</a>
+          <div class="nav-item-dropdown">
+            <a href="courses.html" class="nav-link" id="nav-courses">
+              Courses <span class="nav-dropdown-arrow">▼</span>
+            </a>
+            <div class="nav-dropdown-menu">
+              <a href="courses.html?category=programming" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#FDF2F7;color:#D80075;">&lt;/&gt;</div>
+                <div>
+                  <div class="dropdown-item-title">Programming & Software</div>
+                  <div class="dropdown-item-desc">Python, Java, Full Stack, C/C++</div>
+                </div>
+              </a>
+              <a href="courses.html?category=cybersecurity" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#F5F3FF;color:#7C3AED;">🛡️</div>
+                <div>
+                  <div class="dropdown-item-title">Cybersecurity & Networking</div>
+                  <div class="dropdown-item-desc">Ethical Hacking, CCNA, CompTIA</div>
+                </div>
+              </a>
+              <a href="courses.html?category=cloud" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#F0F9FF;color:#0284C7;">☁️</div>
+                <div>
+                  <div class="dropdown-item-title">Cloud & DevOps</div>
+                  <div class="dropdown-item-desc">AWS, Azure, Docker, Kubernetes</div>
+                </div>
+              </a>
+              <a href="courses.html?category=accounting" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#ECFDF5;color:#10B981;">📊</div>
+                <div>
+                  <div class="dropdown-item-title">Accounting & Finance</div>
+                  <div class="dropdown-item-desc">Tally Prime, GST, Advanced Excel</div>
+                </div>
+              </a>
+              <div style="border-top: 1px solid var(--border-light); margin-top: 0.5rem; padding-top: 0.5rem;">
+                <a href="courses.html" style="font-size:0.8125rem;font-weight:700;color:var(--primary);display:block;text-align:center;text-decoration:none;">View All 35+ Courses →</a>
+              </div>
+            </div>
+          </div>
+          <a href="contact.html" class="nav-link active" id="nav-contact">Contact Us</a>
+        </nav>
+
+        <!-- Right Action Buttons -->
+        <div class="nav-actions">
+          <a href="courses.html" class="btn btn-primary btn-sm" id="nav-explore-courses-btn">
+            Explore Courses →
+          </a>
+
+          <!-- Hamburger Button (Mobile) -->
+          <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle Menu" type="button">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer & Backdrop -->
+    <div class="mobile-nav-backdrop" id="mobile-nav-backdrop"></div>
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Menu">
+      <div class="brand-logo" style="margin-bottom: 1rem;">
+        <div class="brand-logo-icon">
+          <img src="logo.svg" alt="Vani Infotech Logo" class="brand-logo-img-sm" width="28" height="28" />
+        </div>
+        <div class="brand-logo-text">
+          <span class="brand-logo-title">VANI</span>
+          <span class="brand-logo-sub">INFOTECH</span>
+        </div>
+      </div>
+      <a href="index.html" class="mobile-nav-link">Home</a>
+      <a href="about.html" class="mobile-nav-link">About</a>
+      <a href="courses.html" class="mobile-nav-link">Courses</a>
+      <a href="categories.html" class="mobile-nav-link">Categories</a>
+      <a href="faq.html" class="mobile-nav-link">FAQ</a>
+      <a href="contact.html" class="mobile-nav-link active">Contact Us</a>
+      <div class="mobile-nav-divider"></div>
+      <a href="courses.html" class="btn btn-primary btn-block">Explore Courses →</a>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content">
+      <!-- Contact Header Banner -->
+      <section class="section-sm section-bg-subtle" style="border-bottom: 1px solid var(--border-light);">
+        <div class="container">
+          <div class="section-eyebrow">Direct Counseling & Campus Visits</div>
+          <h1 class="section-title" style="margin-bottom: 0.5rem;">Get in Touch With Our Team</h1>
+          <p class="section-desc" style="max-width: 700px;">
+            Have questions about course dates, syllabus details, or fee discounts? Speak directly with our faculty in Peelamedu, Coimbatore.
+          </p>
+        </div>
+      </section>
+
+      <!-- Main Contact Section: Form + Details -->
+      <section class="section" id="contact-main-section">
+        <div class="container">
+          <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:start;" class="hero-grid">
+            <!-- Contact Form Card -->
+            <div class="card" style="padding:2.5rem;background:#ffffff;box-shadow:var(--shadow-xl);">
+              <h2 style="font-family:var(--font-heading);font-size:1.75rem;font-weight:900;margin-bottom:0.5rem;color:var(--text-main);">
+                Send Us an Inquiry
+              </h2>
+              <p style="font-size:0.875rem;color:var(--text-muted);margin-bottom:1.75rem;">
+                Fill out this quick form and our counseling desk will get in touch with you within 2 hours.
+              </p>
+
+              <form id="contact-form" novalidate>
+                <div class="form-group">
+                  <label for="contact-name" class="form-label">Full Name *</label>
+                  <input type="text" id="contact-name" class="form-input" placeholder="e.g. Rahul Sharma" required />
+                  <div class="form-error-feedback">Please enter your full name (at least 2 characters).</div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email" class="form-label">Email Address *</label>
+                  <input type="email" id="contact-email" class="form-input" placeholder="e.g. rahul@example.com" required />
+                  <div class="form-error-feedback">Please enter a valid email address.</div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-phone" class="form-label">Phone Number (WhatsApp)</label>
+                  <input type="tel" id="contact-phone" class="form-input" placeholder="e.g. +91 91509 99566" />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-subject" class="form-label">Course or Subject of Interest *</label>
+                  <input type="text" id="contact-subject" class="form-input" placeholder="e.g. Python & Full Stack Course Inquiry" required />
+                  <div class="form-error-feedback">Please specify the course or subject.</div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-message" class="form-label">Your Message or Questions *</label>
+                  <textarea id="contact-message" class="form-textarea" placeholder="Tell us about your learning goals or questions..." required></textarea>
+                  <div class="form-error-feedback">Please enter a message (at least 10 characters).</div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg btn-block" id="btn-submit-contact">
+                  Send Message →
+                </button>
+              </form>
+            </div>
+
+            <!-- Campus Contact Info & Location -->
+            <div>
+              <div class="card" style="padding:2rem;margin-bottom:2rem;">
+                <h3 style="font-family:var(--font-heading);font-size:1.35rem;font-weight:900;margin-bottom:1.25rem;color:var(--text-main);">
+                  Campus Information
+                </h3>
+                
+                <div style="display:flex;flex-direction:column;gap:1.25rem;">
+                  <a href="https://maps.google.com/?q=Gandhimaanagar+Peelamedu+Coimbatore" target="_blank" rel="noopener noreferrer" style="display:flex;gap:0.75rem;align-items:flex-start;text-decoration:none;color:inherit;padding:0.5rem;margin:-0.5rem;border-radius:var(--radius-sm);transition:background 0.15s ease;" onmouseover="this.style.background='var(--bg-subtle)'" onmouseout="this.style.background='transparent'" title="Open in Google Maps for directions">
+                    <div style="width:36px;height:36px;border-radius:var(--radius-sm);background:var(--primary-subtle);color:var(--primary);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                      📍
+                    </div>
+                    <div>
+                      <strong style="font-size:0.9375rem;color:var(--text-main);display:flex;align-items:center;gap:0.35rem;">
+                        Training Center Address <span style="font-size:0.7rem;font-weight:600;color:var(--primary);background:var(--primary-subtle);padding:0.1rem 0.4rem;border-radius:4px;">Maps ↗</span>
+                      </strong>
+                      <span style="font-size:0.875rem;color:var(--text-muted);line-height:1.5;">
+                        Gandhimaanagar, Peelamedu (North), Coimbatore, Tamil Nadu, India
+                      </span>
+                    </div>
+                  </a>
+
+                  <div style="display:flex;gap:0.75rem;align-items:flex-start;">
+                    <div style="width:36px;height:36px;border-radius:var(--radius-sm);background:rgba(5, 150, 105, 0.1);color:var(--accent-emerald);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                      📞
+                    </div>
+                    <div>
+                      <strong style="font-size:0.9375rem;color:var(--text-main);display:block;">Direct Phone & WhatsApp</strong>
+                      <span style="font-size:0.875rem;color:var(--text-muted);">
+                        <a href="tel:+919150999566" style="color:inherit;text-decoration:none;">+91 91509 99566</a>
+                      </span>
+                    </div>
+                  </div>
+
+                  <div style="display:flex;gap:0.75rem;align-items:flex-start;">
+                    <div style="width:36px;height:36px;border-radius:var(--radius-sm);background:rgba(2, 132, 199, 0.1);color:var(--accent-sky);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                      ✉️
+                    </div>
+                    <div>
+                      <strong style="font-size:0.9375rem;color:var(--text-main);display:block;">Official Admissions Email</strong>
+                      <span style="font-size:0.875rem;color:var(--text-muted);">
+                        <a href="mailto:vaniinfotechvit@gmail.com" style="color:inherit;text-decoration:none;">vaniinfotechvit@gmail.com</a>
+                      </span>
+                    </div>
+                  </div>
+
+                  <div style="display:flex;gap:0.75rem;align-items:flex-start;">
+                    <div style="width:36px;height:36px;border-radius:var(--radius-sm);background:rgba(124, 58, 237, 0.1);color:var(--accent-purple);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                      ⏰
+                    </div>
+                    <div>
+                      <strong style="font-size:0.9375rem;color:var(--text-main);display:block;">Operating Hours</strong>
+                      <span style="font-size:0.875rem;color:var(--text-muted);">
+                        Monday – Saturday: 7:30 AM – 8:30 PM<br />Sunday: 9:00 AM – 3:00 PM
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Connect on Social Media & WhatsApp -->
+                <div style="margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--border-light);">
+                  <div style="font-size:0.8125rem;font-weight:700;color:var(--text-main);margin-bottom:0.75rem;text-transform:uppercase;letter-spacing:0.5px;">
+                    Connect Across Channels
+                  </div>
+                  <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+                    <a href="https://wa.me/919150999566" target="_blank" rel="noopener noreferrer" class="btn btn-sm" style="background:#25D366;color:#ffffff;border:none;">
+                      <i class="bi bi-whatsapp me-1"></i> WhatsApp
+                    </a>
+                    <a href="https://www.instagram.com/vani_infotech_vit?igsh=NHo0dHRhcG0ycXl1" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                      <i class="bi bi-instagram me-1"></i> Instagram
+                    </a>
+                    <a href="https://www.linkedin.com/in/vani-infotech-01303a370/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                      <i class="bi bi-linkedin me-1"></i> LinkedIn
+                    </a>
+                    <a href="https://www.youtube.com/@vaniinfotechvit" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                      <i class="bi bi-youtube me-1"></i> YouTube
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Location Map Frame -->
+              <div class="card" style="padding:1.25rem;background:#ffffff;">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.75rem;">
+                  <h4 style="font-family:var(--font-heading);font-size:1.1rem;font-weight:800;margin:0;color:var(--text-main);">
+                    Campus Location & Map
+                  </h4>
+                  <a href="https://maps.google.com/?q=Gandhimaanagar+Peelamedu+Coimbatore" target="_blank" rel="noopener noreferrer" class="badge badge-primary" style="text-decoration:none;font-size:0.75rem;padding:0.35rem 0.65rem;" title="Get GPS Directions on Google Maps">
+                    <i class="bi bi-geo-alt-fill me-1"></i> Directions
+                  </a>
+                </div>
+                
+                <a href="https://maps.google.com/?q=Gandhimaanagar+Peelamedu+Coimbatore" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none;color:inherit;position:relative;overflow:hidden;border-radius:var(--radius-md);border:1px solid var(--border-light);box-shadow:var(--shadow-sm);transition:all 0.25s ease;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='var(--shadow-md)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='var(--shadow-sm)'" title="Click anywhere to open GPS Directions in Google Maps">
+                  <div style="width:100%;height:220px;position:relative;background:#f1f5f9;">
+                    <iframe 
+                      title="Vani Infotech Campus Map" 
+                      src="https://maps.google.com/maps?q=Gandhimaanagar,%20Peelamedu,%20Coimbatore,%20Tamil%20Nadu&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                      width="100%" 
+                      height="100%" 
+                      style="border:0;display:block;pointer-events:none;" 
+                      loading="lazy"
+                      referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <!-- Overlay to ensure clicking anywhere navigates -->
+                    <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top, rgba(15,23,42,0.92) 0%, rgba(15,23,42,0.6) 70%, transparent 100%);padding:0.875rem;display:flex;align-items:center;justify-content:space-between;color:#ffffff;">
+                      <div>
+                        <div style="font-size:0.875rem;font-weight:700;display:flex;align-items:center;gap:0.35rem;">
+                          <i class="bi bi-geo-alt-fill" style="color:var(--primary);"></i> Vani Infotech Campus
+                        </div>
+                        <div style="font-size:0.75rem;color:rgba(255,255,255,0.85);margin-top:0.1rem;">Gandhimaanagar, Peelamedu, Coimbatore</div>
+                      </div>
+                      <span class="btn btn-primary btn-sm" style="padding:0.35rem 0.75rem;font-size:0.75rem;pointer-events:none;white-space:nowrap;">
+                        Navigate <i class="bi bi-arrow-up-right ms-1"></i>
+                      </span>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Page Booster (CONTACT Mandatory) -->
+      <section class="container">
+        <div class="page-booster" id="contact-page-booster">
+          <div class="page-booster-inner">
+            <h2 class="page-booster-title">We're Here to Help</h2>
+            <p class="page-booster-desc">
+              Whether you need syllabus consultation, batch timing adjustments, or corporate group training, our counselors are ready to help.
+            </p>
+            <div class="page-booster-actions">
+              <a href="tel:+919150999566" class="btn btn-primary btn-lg" id="booster-contact-call">
+                Call +91 91509 99566
+              </a>
+              <a href="register.html" class="btn btn-outline-white btn-lg" id="booster-contact-register">
+                Register for Admission
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer" id="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand-logo">
+              <div class="brand-logo-icon">
+                <img src="logo.svg" alt="Vani Infotech Logo" class="brand-logo-img" width="34" height="34" style="background:#ffffff;padding:2px;border-radius:6px;" />
+              </div>
+              <div class="brand-logo-text">
+                <span class="brand-logo-title" style="color:#ffffff;">VANI <span style="color:var(--primary);">INFOTECH</span></span>
+                <span class="brand-logo-sub" style="color:rgba(255,255,255,0.6);">Coimbatore, India</span>
+              </div>
+            </div>
+            <p class="footer-brand-desc">
+              Empowering students and professionals with industry-ready technical education, hands-on labs, and recognized certifications since 2010.
+            </p>
+            <a href="https://maps.google.com/?q=Gandhimaanagar+Peelamedu+Coimbatore" target="_blank" rel="noopener noreferrer" style="font-size:0.875rem;color:rgba(255,255,255,0.75);margin-bottom:1rem;display:inline-block;text-decoration:none;transition:color 0.15s ease;" onmouseover="this.style.color='#ffffff'" onmouseout="this.style.color='rgba(255,255,255,0.75)'" title="Navigate to Vani Infotech in Google Maps">
+              📍 Gandhimaanagar, Peelamedu (North), Coimbatore, Tamil Nadu, India ↗
+            </a>
+
+            <!-- Social Media & Messaging Links -->
+            <div class="footer-social-links">
+              <a href="https://www.instagram.com/vani_infotech_vit?igsh=NHo0dHRhcG0ycXl1" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-instagram" title="Follow us on Instagram" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/vani-infotech-01303a370/" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-linkedin" title="Connect on LinkedIn" aria-label="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="https://www.youtube.com/@vaniinfotechvit" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-youtube" title="Watch on YouTube" aria-label="YouTube">
+                <i class="bi bi-youtube"></i>
+              </a>
+              <a href="https://wa.me/919150999566" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-whatsapp" title="Chat on WhatsApp" aria-label="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Navigation</h4>
+            <ul class="footer-links">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="courses.html" class="footer-link">All Courses</a></li>
+              <li><a href="categories.html" class="footer-link">Learning Tracks</a></li>
+              <li><a href="register.html" class="footer-link">Course Enrollment</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Company</h4>
+            <ul class="footer-links">
+              <li><a href="about.html" class="footer-link">About Us</a></li>
+              <li><a href="faq.html" class="footer-link">FAQ & Help</a></li>
+              <li><a href="contact.html" class="footer-link">Contact Support</a></li>
+              <li><a href="register.html" class="footer-link">New Enrollment</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Contact Us</h4>
+            <p style="font-size:0.875rem;color:rgba(255,255,255,0.7);margin-bottom:0.75rem;">
+              📞 <a href="tel:+919150999566" style="color:inherit;text-decoration:none;">+91 91509 99566</a>
+            </p>
+            <p style="font-size:0.875rem;color:rgba(255,255,255,0.7);margin-bottom:1rem;">
+              ✉️ <a href="mailto:vaniinfotechvit@gmail.com" style="color:inherit;text-decoration:none;">vaniinfotechvit@gmail.com</a>
+            </p>
+            <a href="contact.html" class="btn btn-primary btn-sm btn-block">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div>© 2026 VANI INFOTECH. All rights reserved. Built as a high-performance static website.</div>
+          <div>Coimbatore, Tamil Nadu, India</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Action Button -->
+    <a href="https://wa.me/919150999566" target="_blank" rel="noopener noreferrer" class="floating-whatsapp-btn" title="Chat directly on WhatsApp" aria-label="Chat directly on WhatsApp">
+      <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Master Vanilla JS -->
+    <script type="module" src="./js/script.js"></script>
+  </body>
+</html>

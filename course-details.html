@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Details & Syllabus | VANI INFOTECH</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.svg" />
+    <meta name="description" content="View detailed syllabus, prerequisites, lab exercises, and certification information for courses at Vani Infotech." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+    <!-- Master CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Site Header & Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-container">
+        <a href="index.html" class="brand-logo" id="nav-brand-logo">
+          <div class="brand-logo-icon">
+            <img src="logo.svg" alt="Vani Infotech Logo" class="brand-logo-img" width="34" height="34" />
+          </div>
+          <div class="brand-logo-text">
+            <span class="brand-logo-title">VANI</span>
+            <span class="brand-logo-sub">INFOTECH</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+          <a href="index.html" class="nav-link" id="nav-home">Home</a>
+          <a href="about.html" class="nav-link" id="nav-about">About</a>
+          <div class="nav-item-dropdown">
+            <a href="courses.html" class="nav-link active" id="nav-courses">
+              Courses <span class="nav-dropdown-arrow">▼</span>
+            </a>
+            <div class="nav-dropdown-menu">
+              <a href="courses.html?category=programming" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#FDF2F7;color:#D80075;">&lt;/&gt;</div>
+                <div>
+                  <div class="dropdown-item-title">Programming & Software</div>
+                  <div class="dropdown-item-desc">Python, Java, Full Stack, C/C++</div>
+                </div>
+              </a>
+              <a href="courses.html?category=cybersecurity" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#F5F3FF;color:#7C3AED;">🛡️</div>
+                <div>
+                  <div class="dropdown-item-title">Cybersecurity & Networking</div>
+                  <div class="dropdown-item-desc">Ethical Hacking, CCNA, CompTIA</div>
+                </div>
+              </a>
+              <a href="courses.html?category=cloud" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#F0F9FF;color:#0284C7;">☁️</div>
+                <div>
+                  <div class="dropdown-item-title">Cloud & DevOps</div>
+                  <div class="dropdown-item-desc">AWS, Azure, Docker, Kubernetes</div>
+                </div>
+              </a>
+              <a href="courses.html?category=accounting" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#ECFDF5;color:#10B981;">📊</div>
+                <div>
+                  <div class="dropdown-item-title">Accounting & Finance</div>
+                  <div class="dropdown-item-desc">Tally Prime, GST, Advanced Excel</div>
+                </div>
+              </a>
+              <div style="border-top: 1px solid var(--border-light); margin-top: 0.5rem; padding-top: 0.5rem;">
+                <a href="courses.html" style="font-size:0.8125rem;font-weight:700;color:var(--primary);display:block;text-align:center;text-decoration:none;">View All 35+ Courses →</a>
+              </div>
+            </div>
+          </div>
+          <a href="contact.html" class="nav-link" id="nav-contact">Contact Us</a>
+        </nav>
+
+        <!-- Right Action Buttons -->
+        <div class="nav-actions">
+          <a href="courses.html" class="btn btn-primary btn-sm" id="nav-explore-courses-btn">
+            Explore Courses →
+          </a>
+
+          <!-- Hamburger Button (Mobile) -->
+          <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle Menu" type="button">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer & Backdrop -->
+    <div class="mobile-nav-backdrop" id="mobile-nav-backdrop"></div>
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Menu">
+      <div class="brand-logo" style="margin-bottom: 1rem;">
+        <div class="brand-logo-icon">
+          <img src="logo.svg" alt="Vani Infotech Logo" class="brand-logo-img-sm" width="28" height="28" />
+        </div>
+        <div class="brand-logo-text">
+          <span class="brand-logo-title">VANI</span>
+          <span class="brand-logo-sub">INFOTECH</span>
+        </div>
+      </div>
+      <a href="index.html" class="mobile-nav-link">Home</a>
+      <a href="about.html" class="mobile-nav-link">About</a>
+      <a href="courses.html" class="mobile-nav-link active">Courses</a>
+      <a href="categories.html" class="mobile-nav-link">Categories</a>
+      <a href="faq.html" class="mobile-nav-link">FAQ</a>
+      <a href="contact.html" class="mobile-nav-link">Contact Us</a>
+      <div class="mobile-nav-divider"></div>
+      <a href="courses.html" class="btn btn-primary btn-block">Explore Courses →</a>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content">
+      <!-- Course Hero Details Section -->
+      <section class="section section-bg-subtle" id="course-details-container" style="border-bottom: 1px solid var(--border-light);">
+        <div class="container">
+          <div style="display:flex;align-items:center;gap:0.5rem;font-size:0.875rem;color:var(--text-muted);margin-bottom:1.5rem;">
+            <a href="index.html" style="color:var(--primary);font-weight:600;">Home</a>
+            <span>/</span>
+            <a href="courses.html" style="color:var(--primary);font-weight:600;">Courses</a>
+            <span>/</span>
+            <span id="course-detail-category">Programming & Development</span>
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr;gap:2.5rem;align-items:start;" class="hero-grid">
+            <div>
+              <div class="section-eyebrow" id="course-detail-category-badge">
+                <span>✦ Industry Certified Program</span>
+              </div>
+              <h1 class="hero-headline" id="course-detail-title" style="font-size:2.5rem;margin-bottom:1rem;">
+                Python Programming
+              </h1>
+              <p class="hero-subtitle" id="course-detail-desc">
+                Learn clean, versatile Python programming from fundamentals to OOP, modules, web scraping, data handling, and automation scripting.
+              </p>
+
+              <div style="display:flex;flex-wrap:wrap;gap:1.25rem;font-size:0.9375rem;font-weight:700;color:var(--text-main);margin-bottom:2rem;padding:1rem;background:var(--bg-surface);border-radius:var(--radius-md);border:1px solid var(--border-light);">
+                <div style="display:flex;align-items:center;gap:0.4rem;">
+                  <span style="color:var(--primary);">★</span>
+                  <span id="course-detail-rating">4.94 (510 ratings)</span>
+                </div>
+                <div>•</div>
+                <div style="display:flex;align-items:center;gap:0.4rem;">
+                  <span>👥</span>
+                  <span id="course-detail-students">510 Students</span>
+                </div>
+                <div>•</div>
+                <div style="display:flex;align-items:center;gap:0.4rem;">
+                  <span>⏱</span>
+                  <span id="course-detail-duration">10 Weeks</span>
+                </div>
+                <div>•</div>
+                <div style="display:flex;align-items:center;gap:0.4rem;">
+                  <span>🎯</span>
+                  <span id="course-detail-level">All Levels</span>
+                </div>
+              </div>
+
+              <!-- Skills Covered -->
+              <div style="margin-bottom: 2rem;">
+                <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:800;margin-bottom:0.75rem;">
+                  Skills You Will Master
+                </h3>
+                <div style="display:flex;flex-wrap:wrap;gap:0.5rem;" id="course-detail-skills">
+                  <!-- Skills badges rendered via JS -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Enrollment Card -->
+            <div class="card" style="padding:2rem;box-shadow:var(--shadow-xl);border-radius:var(--radius-xl);background:#ffffff;">
+              <h3 style="font-family:var(--font-heading);font-size:1.35rem;font-weight:800;margin-bottom:1.25rem;color:var(--text-main);">
+                Course Enrollment
+              </h3>
+
+              <ul style="display:flex;flex-direction:column;gap:0.75rem;font-size:0.875rem;color:var(--text-muted);margin-bottom:2rem;">
+                <li style="display:flex;align-items:center;gap:0.5rem;"><span style="color:var(--accent-emerald);font-weight:bold;">✓</span> <span id="course-detail-modules">16 Intensive Modules</span></li>
+                <li style="display:flex;align-items:center;gap:0.5rem;"><span style="color:var(--accent-emerald);font-weight:bold;">✓</span> 100% Practical Hands-on Coding Labs</li>
+                <li style="display:flex;align-items:center;gap:0.5rem;"><span style="color:var(--accent-emerald);font-weight:bold;">✓</span> 1-on-1 Mentor Guidance & Code Reviews</li>
+                <li style="display:flex;align-items:center;gap:0.5rem;"><span style="color:var(--accent-emerald);font-weight:bold;">✓</span> Official Vani Infotech Certificate</li>
+                <li style="display:flex;align-items:center;gap:0.5rem;"><span style="color:var(--accent-emerald);font-weight:bold;">✓</span> Lifetime Access to Notes & Code Repos</li>
+              </ul>
+
+              <a href="register.html" class="btn btn-primary btn-lg btn-block mb-2" id="btn-enroll-course">
+                Enroll in This Course →
+              </a>
+              <a href="contact.html" class="btn btn-outline btn-block">
+                Request Free Demo Session
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Detailed Syllabus Accordion Section -->
+      <section class="section section-bg-white" id="course-syllabus-section">
+        <div class="container">
+          <div class="section-header text-left" style="margin-bottom: 2rem;">
+            <div class="section-eyebrow">Curriculum Breakdown</div>
+            <h2 class="section-title">Comprehensive Course Syllabus</h2>
+            <p class="section-desc">
+              Every module is designed to give you practical code capabilities and deep theoretical clarity.
+            </p>
+          </div>
+
+          <div class="faq-container" id="course-detail-syllabus" style="max-width: 100%; margin: 0;">
+            <!-- Syllabus Accordion Items rendered dynamically via js/script.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Page Booster (COURSE DETAILS Mandatory) -->
+      <section class="container">
+        <div class="page-booster" id="course-details-page-booster">
+          <div class="page-booster-inner">
+            <h2 class="page-booster-title">Ready to Start This Course?</h2>
+            <p class="page-booster-desc">
+              Seats are limited per batch to ensure dedicated personal attention. Enroll today or request a live consultation with our counselors.
+            </p>
+            <div class="page-booster-actions">
+              <a href="register.html" class="btn btn-primary btn-lg" id="booster-enroll-link">
+                Enroll Now →
+              </a>
+              <a href="courses.html" class="btn btn-outline-white btn-lg" id="booster-back-to-courses">
+                Back to All Courses
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer" id="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand-logo">
+              <div class="brand-logo-icon">
+                <img src="logo.svg" alt="Vani Infotech Logo" class="brand-logo-img" width="34" height="34" style="background:#ffffff;padding:2px;border-radius:6px;" />
+              </div>
+              <div class="brand-logo-text">
+                <span class="brand-logo-title" style="color:#ffffff;">VANI <span style="color:var(--primary);">INFOTECH</span></span>
+                <span class="brand-logo-sub" style="color:rgba(255,255,255,0.6);">Coimbatore, India</span>
+              </div>
+            </div>
+            <p class="footer-brand-desc">
+              Empowering students and professionals with industry-ready technical education, hands-on labs, and recognized certifications since 2010.
+            </p>
+            <a href="https://maps.google.com/?q=Gandhimaanagar+Peelamedu+Coimbatore" target="_blank" rel="noopener noreferrer" style="font-size:0.875rem;color:rgba(255,255,255,0.75);margin-bottom:1rem;display:inline-block;text-decoration:none;transition:color 0.15s ease;" onmouseover="this.style.color='#ffffff'" onmouseout="this.style.color='rgba(255,255,255,0.75)'" title="Navigate to Vani Infotech in Google Maps">
+              📍 Gandhimaanagar, Peelamedu (North), Coimbatore, Tamil Nadu, India ↗
+            </a>
+
+            <!-- Social Media & Messaging Links -->
+            <div class="footer-social-links">
+              <a href="https://www.instagram.com/vani_infotech_vit?igsh=NHo0dHRhcG0ycXl1" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-instagram" title="Follow us on Instagram" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/vani-infotech-01303a370/" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-linkedin" title="Connect on LinkedIn" aria-label="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="https://www.youtube.com/@vaniinfotechvit" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-youtube" title="Watch on YouTube" aria-label="YouTube">
+                <i class="bi bi-youtube"></i>
+              </a>
+              <a href="https://wa.me/919150999566" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-whatsapp" title="Chat on WhatsApp" aria-label="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Navigation</h4>
+            <ul class="footer-links">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="courses.html" class="footer-link">All Courses</a></li>
+              <li><a href="categories.html" class="footer-link">Learning Tracks</a></li>
+              <li><a href="register.html" class="footer-link">Course Enrollment</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Company</h4>
+            <ul class="footer-links">
+              <li><a href="about.html" class="footer-link">About Us</a></li>
+              <li><a href="faq.html" class="footer-link">FAQ & Help</a></li>
+              <li><a href="contact.html" class="footer-link">Contact Support</a></li>
+              <li><a href="register.html" class="footer-link">New Enrollment</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Contact Us</h4>
+            <p style="font-size:0.875rem;color:rgba(255,255,255,0.7);margin-bottom:0.75rem;">
+              📞 <a href="tel:+919150999566" style="color:inherit;text-decoration:none;">+91 91509 99566</a>
+            </p>
+            <p style="font-size:0.875rem;color:rgba(255,255,255,0.7);margin-bottom:1rem;">
+              ✉️ <a href="mailto:vaniinfotechvit@gmail.com" style="color:inherit;text-decoration:none;">vaniinfotechvit@gmail.com</a>
+            </p>
+            <a href="contact.html" class="btn btn-primary btn-sm btn-block">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div>© 2026 VANI INFOTECH. All rights reserved. Built as a high-performance static website.</div>
+          <div>Coimbatore, Tamil Nadu, India</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Action Button -->
+    <a href="https://wa.me/919150999566" target="_blank" rel="noopener noreferrer" class="floating-whatsapp-btn" title="Chat directly on WhatsApp" aria-label="Chat directly on WhatsApp">
+      <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Master Vanilla JS -->
+    <script type="module" src="./js/script.js"></script>
+  </body>
+</html>

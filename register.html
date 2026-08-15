@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Admission & Course Enrollment | VANI INFOTECH</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.svg" />
+    <meta name="description" content="Apply for admission into IT certification courses at Vani Infotech in Peelamedu, Coimbatore." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+    <!-- Master CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Site Header & Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-container">
+        <a href="index.html" class="brand-logo" id="nav-brand-logo">
+          <div class="brand-logo-icon">
+            <img src="logo.svg" alt="Vani Infotech Logo" class="brand-logo-img" width="34" height="34" />
+          </div>
+          <div class="brand-logo-text">
+            <span class="brand-logo-title">VANI</span>
+            <span class="brand-logo-sub">INFOTECH</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+          <a href="index.html" class="nav-link" id="nav-home">Home</a>
+          <a href="about.html" class="nav-link" id="nav-about">About</a>
+          <div class="nav-item-dropdown">
+            <a href="courses.html" class="nav-link" id="nav-courses">
+              Courses <span class="nav-dropdown-arrow">▼</span>
+            </a>
+            <div class="nav-dropdown-menu">
+              <a href="courses.html?category=programming" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#FDF2F7;color:#D80075;">&lt;/&gt;</div>
+                <div>
+                  <div class="dropdown-item-title">Programming & Software</div>
+                  <div class="dropdown-item-desc">Python, Java, Full Stack, C/C++</div>
+                </div>
+              </a>
+              <a href="courses.html?category=cybersecurity" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#F5F3FF;color:#7C3AED;">🛡️</div>
+                <div>
+                  <div class="dropdown-item-title">Cybersecurity & Networking</div>
+                  <div class="dropdown-item-desc">Ethical Hacking, CCNA, CompTIA</div>
+                </div>
+              </a>
+              <a href="courses.html?category=cloud" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#F0F9FF;color:#0284C7;">☁️</div>
+                <div>
+                  <div class="dropdown-item-title">Cloud & DevOps</div>
+                  <div class="dropdown-item-desc">AWS, Azure, Docker, Kubernetes</div>
+                </div>
+              </a>
+              <a href="courses.html?category=accounting" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#ECFDF5;color:#10B981;">📊</div>
+                <div>
+                  <div class="dropdown-item-title">Accounting & Finance</div>
+                  <div class="dropdown-item-desc">Tally Prime, GST, Advanced Excel</div>
+                </div>
+              </a>
+              <div style="border-top: 1px solid var(--border-light); margin-top: 0.5rem; padding-top: 0.5rem;">
+                <a href="courses.html" style="font-size:0.8125rem;font-weight:700;color:var(--primary);display:block;text-align:center;text-decoration:none;">View All 35+ Courses →</a>
+              </div>
+            </div>
+          </div>
+          <a href="contact.html" class="nav-link" id="nav-contact">Contact Us</a>
+        </nav>
+
+        <!-- Right Action Buttons -->
+        <div class="nav-actions">
+          <a href="courses.html" class="btn btn-primary btn-sm" id="nav-explore-courses-btn">
+            Explore Courses →
+          </a>
+
+          <!-- Hamburger Button (Mobile) -->
+          <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle Menu" type="button">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer & Backdrop -->
+    <div class="mobile-nav-backdrop" id="mobile-nav-backdrop"></div>
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Menu">
+      <div class="brand-logo" style="margin-bottom: 1rem;">
+        <div class="brand-logo-icon">
+          <img src="logo.svg" alt="Vani Infotech Logo" class="brand-logo-img-sm" width="28" height="28" />
+        </div>
+        <div class="brand-logo-text">
+          <span class="brand-logo-title">VANI</span>
+          <span class="brand-logo-sub">INFOTECH</span>
+        </div>
+      </div>
+      <a href="index.html" class="mobile-nav-link">Home</a>
+      <a href="about.html" class="mobile-nav-link">About</a>
+      <a href="courses.html" class="mobile-nav-link">Courses</a>
+      <a href="categories.html" class="mobile-nav-link">Categories</a>
+      <a href="faq.html" class="mobile-nav-link">FAQ</a>
+      <a href="contact.html" class="mobile-nav-link">Contact Us</a>
+      <div class="mobile-nav-divider"></div>
+      <a href="courses.html" class="btn btn-primary btn-block">Explore Courses →</a>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content">
+      <!-- Enrolment Page Hero -->
+      <section class="enrol-hero">
+        <div class="container">
+          <div class="enrol-hero-badge">
+            <span class="enrol-pulse-dot"></span>
+            <span>Admissions Open for 2026 Batches</span>
+          </div>
+          <h1 class="enrol-hero-title">Student Enrolment Form</h1>
+          <p class="enrol-hero-subtitle">
+            Take the first step toward high-growth technical careers. Fill out the application below to reserve your 1-on-1 workstation seat, book a free live demo, and get personal career counseling.
+          </p>
+
+          <div class="enrol-highlights-bar">
+            <div class="enrol-highlight-item">
+              <i class="bi bi-shield-check enrol-highlight-icon"></i>
+              <span>ISO 9001:2015 Certified Academy</span>
+            </div>
+            <div class="enrol-highlight-item">
+              <i class="bi bi-laptop enrol-highlight-icon"></i>
+              <span>1:1 Dedicated PC in AC Labs</span>
+            </div>
+            <div class="enrol-highlight-item">
+              <i class="bi bi-mortarboard enrol-highlight-icon"></i>
+              <span>100% Placement Assistance</span>
+            </div>
+            <div class="enrol-highlight-item">
+              <i class="bi bi-clock-history enrol-highlight-icon"></i>
+              <span>Flexible Weekday & Weekend Slots</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Form & Guidance Section -->
+      <section class="section" style="padding-top: 3rem; padding-bottom: 4.5rem; background-color: var(--bg-subtle);">
+        <div class="container">
+          <div class="enrol-layout-grid">
+            
+            <!-- Left Sidebar / Why Enrol & Help -->
+            <aside class="enrol-sidebar">
+              <!-- Perks Card -->
+              <div class="enrol-info-card">
+                <h3 class="enrol-card-heading">
+                  <i class="bi bi-stars" style="color:var(--primary);"></i>
+                  Why Choose Vani Infotech?
+                </h3>
+                <div class="enrol-perks-list">
+                  <div class="enrol-perk-item">
+                    <div class="enrol-perk-icon-wrap">
+                      <i class="bi bi-cpu"></i>
+                    </div>
+                    <div class="enrol-perk-text">
+                      <h4>Hands-on Practical Labs</h4>
+                      <p>Work on real software projects with daily instructor reviews and git repositories.</p>
+                    </div>
+                  </div>
+
+                  <div class="enrol-perk-item">
+                    <div class="enrol-perk-icon-wrap" style="background:#EEF2FF;color:#4F46E5;">
+                      <i class="bi bi-person-video3"></i>
+                    </div>
+                    <div class="enrol-perk-text">
+                      <h4>Industry-Veteran Mentors</h4>
+                      <p>Learn directly from senior engineers with 10+ years in IT and corporate training.</p>
+                    </div>
+                  </div>
+
+                  <div class="enrol-perk-item">
+                    <div class="enrol-perk-icon-wrap" style="background:#ECFDF5;color:#10B981;">
+                      <i class="bi bi-award"></i>
+                    </div>
+                    <div class="enrol-perk-text">
+                      <h4>Verifiable Certificate</h4>
+                      <p>Receive globally recognized credentials with QR validation upon course completion.</p>
+                    </div>
+                  </div>
+
+                  <div class="enrol-perk-item">
+                    <div class="enrol-perk-icon-wrap" style="background:#FFFBEB;color:#F59E0B;">
+                      <i class="bi bi-briefcase"></i>
+                    </div>
+                    <div class="enrol-perk-text">
+                      <h4>Interview & Career Prep</h4>
+                      <p>Resume structuring, LinkedIn optimization, mock interviews, and hiring partner connects.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+
+              <!-- Immediate Helpline Card -->
+              <div class="enrol-help-card">
+                <p>Have questions before enrolling? Talk directly to our academic counselor in Peelamedu:</p>
+                <a href="https://wa.me/919150999566?text=Hi%20Vani%20Infotech,%20I%20would%20like%20to%20know%20more%20about%20student%20enrollment." target="_blank" rel="noopener" class="enrol-help-btn">
+                  <i class="bi bi-whatsapp"></i> Chat on WhatsApp
+                </a>
+                <div style="font-size:0.75rem;color:var(--text-light);margin-top:0.6rem;">
+                  📞 +91 91509 99566 | Mon–Sat, 8:00 AM – 8:30 PM
+                </div>
+              </div>
+            </aside>
+
+            <!-- Right Column / Enrolment Form Card -->
+            <div class="enrol-main-form-card" id="enrol-card-container">
+              
+              <!-- Form Success State (Enrolment Application Received on WhatsApp) -->
+              <div class="enrol-success-state" id="enrol-success-view">
+                <div class="enrol-success-icon">
+                  <i class="bi bi-check-lg"></i>
+                </div>
+                <h2 class="enrol-success-title">Enrolment Application Received!</h2>
+                <div class="enrol-success-token" id="enrol-ref-token">Ref ID: #VI-2026-ENR</div>
+                <p style="font-size:0.9375rem;color:var(--text-muted);max-width:520px;margin:0 auto 1rem auto;">
+                  Thank you for applying with Vani Infotech. Your student reservation is logged. Complete your admission verification instantly via WhatsApp.
+                </p>
+
+                <!-- WhatsApp Transmission Card -->
+                <div class="enrol-whatsapp-card">
+                  <div class="enrol-whatsapp-badge">
+                    <i class="bi bi-whatsapp"></i> Admissions Desk Connected
+                  </div>
+                  <h3 class="enrol-whatsapp-title">Fast-Track Your Admission on WhatsApp</h3>
+                  <p class="enrol-whatsapp-desc">
+                    Your application message has been formatted with your course choice, preferred batch slot, and student ID. Click below to send directly to our admissions team:
+                  </p>
+                  <a href="#" id="enrol-wa-send-btn" target="_blank" rel="noopener" class="enrol-wa-btn-primary">
+                    <i class="bi bi-whatsapp" style="font-size:1.25rem;"></i>
+                    <span>Send Application via WhatsApp</span>
+                  </a>
+                </div>
+
+                <!-- Structured Application Receipt -->
+                <div class="enrol-receipt-box" id="enrol-receipt-box">
+                  <div class="enrol-receipt-header">
+                    <span><i class="bi bi-receipt me-1"></i> Application Summary Slip</span>
+                    <span id="receipt-date-time">Today</span>
+                  </div>
+                  <div class="enrol-receipt-grid">
+                    <div class="enrol-receipt-row">
+                      <span class="enrol-receipt-label">Student Name</span>
+                      <span class="enrol-receipt-val" id="receipt-student-name">-</span>
+                    </div>
+                    <div class="enrol-receipt-row">
+                      <span class="enrol-receipt-label">Course Program</span>
+                      <span class="enrol-receipt-val" id="receipt-course-name" style="color:var(--primary);">-</span>
+                    </div>
+                    <div class="enrol-receipt-row">
+                      <span class="enrol-receipt-label">Training Mode</span>
+                      <span class="enrol-receipt-val" id="receipt-mode">-</span>
+                    </div>
+                    <div class="enrol-receipt-row">
+                      <span class="enrol-receipt-label">Batch Timing</span>
+                      <span class="enrol-receipt-val" id="receipt-batch">-</span>
+                    </div>
+                    <div class="enrol-receipt-row">
+                      <span class="enrol-receipt-label">Contact Phone</span>
+                      <span class="enrol-receipt-val" id="receipt-phone">-</span>
+                    </div>
+                    <div class="enrol-receipt-row">
+                      <span class="enrol-receipt-label">Email Address</span>
+                      <span class="enrol-receipt-val" id="receipt-email">-</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 3-Step Next Process -->
+                <div class="enrol-success-steps">
+                  <div class="enrol-succ-step-item">
+                    <div class="enrol-succ-step-num">1</div>
+                    <div>
+                      <strong>Admissions Verification on WhatsApp</strong>
+                      <div style="color:var(--text-muted);font-size:0.8125rem;">Our counselor validates your seat slot and answers any specific queries.</div>
+                    </div>
+                  </div>
+                  <div class="enrol-succ-step-item">
+                    <div class="enrol-succ-step-num">2</div>
+                    <div>
+                      <strong>Free Demo & Workstation Allocation</strong>
+                      <div style="color:var(--text-muted);font-size:0.8125rem;">Visit our AC lab in Peelamedu or join an online trial session with courseware.</div>
+                    </div>
+                  </div>
+                  <div class="enrol-succ-step-item">
+                    <div class="enrol-succ-step-num">3</div>
+                    <div>
+                      <strong>Batch Commencement & Kit Handover</strong>
+                      <div style="color:var(--text-muted);font-size:0.8125rem;">Receive your course curriculum, git repository, lab login, and 1-on-1 mentor guidance.</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="d-flex flex-wrap justify-content-center gap-2 mt-4">
+                  <button type="button" class="btn btn-outline" id="btn-copy-enrol-summary">
+                    <i class="bi bi-clipboard me-1"></i> Copy Application Text
+                  </button>
+                  <button type="button" class="btn btn-ghost" id="btn-reset-enrol-form">
+                    <i class="bi bi-arrow-clockwise me-1"></i> Submit Another Application
+                  </button>
+                </div>
+              </div>
+
+              <!-- Main Interactive Form -->
+              <form id="register-form" novalidate>
+                
+                <!-- Section 1: Personal & Contact Information -->
+                <div class="enrol-form-step-section">
+                  <div class="enrol-step-header">
+                    <div class="enrol-step-number">1</div>
+                    <div>
+                      <h3 class="enrol-step-title">Student Details & Contact</h3>
+                    </div>
+                    <span class="enrol-step-subtitle">Step 1 of 3</span>
+                  </div>
+
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <div class="form-group mb-0">
+                        <label for="register-name" class="form-label">Full Name <span class="required">*</span></label>
+                        <div class="enrol-input-wrap">
+                          <input type="text" id="register-name" class="form-control" placeholder="e.g. Priya Sundaram" required />
+                          <i class="bi bi-person enrol-input-icon"></i>
+                        </div>
+                        <div class="form-error-msg">Please enter your full name (minimum 2 characters).</div>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <div class="form-group mb-0">
+                        <label for="register-email" class="form-label">Email Address <span class="required">*</span></label>
+                        <div class="enrol-input-wrap">
+                          <input type="email" id="register-email" class="form-control" placeholder="priya.s@example.com" required />
+                          <i class="bi bi-envelope enrol-input-icon"></i>
+                        </div>
+                        <div class="form-error-msg">Please enter a valid email address.</div>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <div class="form-group mb-0">
+                        <label for="register-phone" class="form-label">Phone / WhatsApp Number <span class="required">*</span></label>
+                        <div class="enrol-input-wrap">
+                          <input type="tel" id="register-phone" class="form-control" placeholder="+91 91509 99566" required />
+                          <i class="bi bi-telephone enrol-input-icon"></i>
+                        </div>
+                        <div class="form-error-msg">Please enter a valid 10-digit phone number.</div>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <div class="form-group mb-0">
+                        <label for="register-city" class="form-label">City / Current Location</label>
+                        <div class="enrol-input-wrap">
+                          <input type="text" id="register-city" class="form-control" placeholder="e.g. Coimbatore, Tirupur, Erode" />
+                          <i class="bi bi-geo-alt enrol-input-icon"></i>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Section 2: Course & Learning Mode -->
+                <div class="enrol-form-step-section">
+                  <div class="enrol-step-header">
+                    <div class="enrol-step-number">2</div>
+                    <div>
+                      <h3 class="enrol-step-title">Course & Learning Preferences</h3>
+                    </div>
+                    <span class="enrol-step-subtitle">Step 2 of 3</span>
+                  </div>
+
+                  <!-- Course Selection Dropdown -->
+                  <div class="form-group">
+                    <label for="register-course" class="form-label">Select Target Course Program <span class="required">*</span></label>
+                    <div class="enrol-input-wrap">
+                      <select id="register-course" class="form-control" required>
+                        <option value="">-- Choose a course program --</option>
+                        <!-- Populated dynamically via JS from catalog -->
+                      </select>
+                      <i class="bi bi-journal-code enrol-input-icon"></i>
+                    </div>
+                    <div class="form-error-msg">Please choose a course program to continue.</div>
+
+                    <!-- Dynamic Course Preview Banner -->
+                    <div class="enrol-course-preview" id="enrol-course-preview-box">
+                      <div class="enrol-course-preview-header">
+                        <div class="enrol-course-preview-title" id="preview-course-title">Course Title</div>
+                        <div class="enrol-course-preview-badges">
+                          <span class="badge badge-magenta" id="preview-course-level">Beginner</span>
+                          <span class="badge badge-emerald" id="preview-course-duration">6 Weeks</span>
+                        </div>
+                      </div>
+                      <p class="enrol-course-preview-desc" id="preview-course-desc">
+                        Course description details will load here dynamically.
+                      </p>
+                      <div class="enrol-course-preview-meta">
+                        <span><i class="bi bi-award me-1" style="color:var(--primary);"></i> Certificate Included</span>
+                        <span><i class="bi bi-laptop me-1" style="color:var(--accent-emerald);"></i> 100% Lab Practical</span>
+                        <a href="courses.html" id="preview-course-link" target="_blank" class="enrol-course-preview-link">
+                          View Syllabus <i class="bi bi-box-arrow-up-right"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Training Mode Cards -->
+                  <div class="form-group mt-3">
+                    <label class="form-label">Preferred Training Mode <span class="required">*</span></label>
+                    <div class="enrol-mode-grid">
+                      <label class="enrol-mode-card">
+                        <input type="radio" name="training-mode" value="classroom" checked />
+                        <div class="enrol-mode-box">
+                          <i class="bi bi-building enrol-mode-icon"></i>
+                          <span class="enrol-mode-name">Classroom Lab</span>
+                          <span class="enrol-mode-desc">Peelamedu, Coimbatore AC Lab with dedicated PC</span>
+                        </div>
+                      </label>
+
+                      <label class="enrol-mode-card">
+                        <input type="radio" name="training-mode" value="online" />
+                        <div class="enrol-mode-box">
+                          <i class="bi bi-display enrol-mode-icon" style="color:var(--accent-sky);"></i>
+                          <span class="enrol-mode-name">Live Online</span>
+                          <span class="enrol-mode-desc">Interactive virtual classes & screen-share labs</span>
+                        </div>
+                      </label>
+
+                      <label class="enrol-mode-card">
+                        <input type="radio" name="training-mode" value="hybrid" />
+                        <div class="enrol-mode-box">
+                          <i class="bi bi-arrow-repeat enrol-mode-icon" style="color:var(--accent-emerald);"></i>
+                          <span class="enrol-mode-name">Hybrid Mode</span>
+                          <span class="enrol-mode-desc">Flexible mix of online theory & weekend practicals</span>
+                        </div>
+                      </label>
+                    </div>
+                  </div>
+
+                  <!-- Preferred Batch Time Selection -->
+                  <div class="form-group mt-3">
+                    <label class="form-label">Preferred Batch Timing</label>
+                    <div class="enrol-batch-grid">
+                      <label class="enrol-batch-option">
+                        <input type="radio" name="batch-timing" value="morning" checked />
+                        <div class="enrol-batch-pill">
+                          <div class="enrol-batch-pill-title">
+                            <i class="bi bi-sunrise" style="color:var(--accent-amber);"></i> Morning Batch
+                          </div>
+                          <div class="enrol-batch-pill-time">7:30 AM – 9:30 AM</div>
+                        </div>
+                      </label>
+
+                      <label class="enrol-batch-option">
+                        <input type="radio" name="batch-timing" value="regular" />
+                        <div class="enrol-batch-pill">
+                          <div class="enrol-batch-pill-title">
+                            <i class="bi bi-sun" style="color:var(--primary);"></i> Regular Day
+                          </div>
+                          <div class="enrol-batch-pill-time">10:00 AM – 1:00 PM</div>
+                        </div>
+                      </label>
+
+                      <label class="enrol-batch-option">
+                        <input type="radio" name="batch-timing" value="evening" />
+                        <div class="enrol-batch-pill">
+                          <div class="enrol-batch-pill-title">
+                            <i class="bi bi-moon-stars" style="color:var(--accent-purple);"></i> Evening Track
+                          </div>
+                          <div class="enrol-batch-pill-time">6:00 PM – 8:30 PM</div>
+                        </div>
+                      </label>
+
+                      <label class="enrol-batch-option">
+                        <input type="radio" name="batch-timing" value="weekend" />
+                        <div class="enrol-batch-pill">
+                          <div class="enrol-batch-pill-title">
+                            <i class="bi bi-calendar-check" style="color:var(--accent-emerald);"></i> Weekend Only
+                          </div>
+                          <div class="enrol-batch-pill-time">Sat & Sun (4h/day)</div>
+                        </div>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Section 3: Academic Background & Goals -->
+                <div class="enrol-form-step-section">
+                  <div class="enrol-step-header">
+                    <div class="enrol-step-number">3</div>
+                    <div>
+                      <h3 class="enrol-step-title">Background & Goals</h3>
+                    </div>
+                    <span class="enrol-step-subtitle">Step 3 of 3</span>
+                  </div>
+
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <div class="form-group mb-0">
+                        <label for="register-status" class="form-label">Current Academic / Professional Status</label>
+                        <div class="enrol-input-wrap">
+                          <select id="register-status" class="form-control">
+                            <option value="college-student">College / University Student</option>
+                            <option value="recent-graduate">Recent Graduate / Fresher</option>
+                            <option value="working-professional">Working Professional</option>
+                            <option value="career-changer">Career Switcher into IT</option>
+                            <option value="school-student">School Student / Hobbyist</option>
+                          </select>
+                          <i class="bi bi-mortarboard enrol-input-icon"></i>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <div class="form-group mb-0">
+                        <label for="register-experience" class="form-label">Current Experience in Topic</label>
+                        <div class="enrol-input-wrap">
+                          <select id="register-experience" class="form-control">
+                            <option value="beginner">Absolute Beginner (Starting from Scratch)</option>
+                            <option value="basic">Basic Knowledge / Self Taught</option>
+                            <option value="intermediate">Intermediate / Want Advanced Project Mastery</option>
+                          </select>
+                          <i class="bi bi-bar-chart enrol-input-icon"></i>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-12">
+                      <div class="form-group mb-0">
+                        <label for="register-notes" class="form-label">Questions or Career Goals (Optional)</label>
+                        <textarea id="register-notes" class="form-control" rows="2" placeholder="e.g. Preparing for TCS / Infosys exams, want placement assistance, need fast-track completion..."></textarea>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Inclusions Ribbon -->
+                <div class="enrol-inclusions-bar">
+                  <div class="enrol-inclusions-title">All Enrolments Include:</div>
+                  <div class="enrol-inclusions-tags">
+                    <span class="enrol-inc-tag"><i class="bi bi-check-circle-fill"></i> 1-on-1 Doubt Solving</span>
+                    <span class="enrol-inc-tag"><i class="bi bi-check-circle-fill"></i> Free Demo Session</span>
+                    <span class="enrol-inc-tag"><i class="bi bi-check-circle-fill"></i> Courseware & Code Files</span>
+                    <span class="enrol-inc-tag"><i class="bi bi-check-circle-fill"></i> ISO Verified Certificate</span>
+                    <span class="enrol-inc-tag"><i class="bi bi-check-circle-fill"></i> Placement Guidance</span>
+                  </div>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="enrol-submit-btn" id="btn-submit-register">
+                  <span>Submit Enrolment & Send via WhatsApp</span>
+                  <i class="bi bi-whatsapp" style="font-size:1.25rem;"></i>
+                </button>
+
+                <div class="enrol-guarantee-note">
+                  <i class="bi bi-shield-lock"></i>
+                  <span>100% Privacy Protected. No spam. Our team will contact you only for admission assistance.</span>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Page Booster -->
+      <section class="container mb-5">
+        <div class="page-booster" id="register-page-booster">
+          <div class="page-booster-inner">
+            <h2 class="page-booster-title">Looking for the Complete Course Directory?</h2>
+            <p class="page-booster-desc">
+              Explore 35+ industry-vetted certification programs across Programming, Cloud, Cybersecurity, Accounting & AI.
+            </p>
+            <div class="page-booster-actions">
+              <a href="courses.html" class="btn btn-primary btn-lg" id="booster-reg-syllabus">
+                Explore All 35+ Courses →
+              </a>
+              <a href="contact.html" class="btn btn-outline-white btn-lg" id="booster-reg-contact">
+                Visit Coimbatore Campus
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer" id="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand-logo">
+              <div class="brand-logo-icon">
+                <img src="logo.svg" alt="Vani Infotech Logo" class="brand-logo-img" width="34" height="34" style="background:#ffffff;padding:2px;border-radius:6px;" />
+              </div>
+              <div class="brand-logo-text">
+                <span class="brand-logo-title" style="color:#ffffff;">VANI <span style="color:var(--primary);">INFOTECH</span></span>
+                <span class="brand-logo-sub" style="color:rgba(255,255,255,0.6);">Coimbatore, India</span>
+              </div>
+            </div>
+            <p class="footer-brand-desc">
+              Empowering students and professionals with industry-ready technical education, hands-on labs, and recognized certifications since 2010.
+            </p>
+            <a href="https://maps.google.com/?q=Gandhimaanagar+Peelamedu+Coimbatore" target="_blank" rel="noopener noreferrer" style="font-size:0.875rem;color:rgba(255,255,255,0.75);margin-bottom:1rem;display:inline-block;text-decoration:none;transition:color 0.15s ease;" onmouseover="this.style.color='#ffffff'" onmouseout="this.style.color='rgba(255,255,255,0.75)'" title="Navigate to Vani Infotech in Google Maps">
+              📍 Gandhimaanagar, Peelamedu (North), Coimbatore, Tamil Nadu, India ↗
+            </a>
+
+            <!-- Social Media & Messaging Links -->
+            <div class="footer-social-links">
+              <a href="https://www.instagram.com/vani_infotech_vit?igsh=NHo0dHRhcG0ycXl1" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-instagram" title="Follow us on Instagram" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/vani-infotech-01303a370/" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-linkedin" title="Connect on LinkedIn" aria-label="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="https://www.youtube.com/@vaniinfotechvit" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-youtube" title="Watch on YouTube" aria-label="YouTube">
+                <i class="bi bi-youtube"></i>
+              </a>
+              <a href="https://wa.me/919150999566" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-whatsapp" title="Chat on WhatsApp" aria-label="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Navigation</h4>
+            <ul class="footer-links">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="courses.html" class="footer-link">All Courses</a></li>
+              <li><a href="categories.html" class="footer-link">Learning Tracks</a></li>
+              <li><a href="register.html" class="footer-link">Course Enrollment</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Company</h4>
+            <ul class="footer-links">
+              <li><a href="about.html" class="footer-link">About Us</a></li>
+              <li><a href="faq.html" class="footer-link">FAQ & Help</a></li>
+              <li><a href="contact.html" class="footer-link">Contact Support</a></li>
+              <li><a href="register.html" class="footer-link">New Enrollment</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Contact Us</h4>
+            <p style="font-size:0.875rem;color:rgba(255,255,255,0.7);margin-bottom:0.75rem;">
+              📞 <a href="tel:+919150999566" style="color:inherit;text-decoration:none;">+91 91509 99566</a>
+            </p>
+            <p style="font-size:0.875rem;color:rgba(255,255,255,0.7);margin-bottom:1rem;">
+              ✉️ <a href="mailto:vaniinfotechvit@gmail.com" style="color:inherit;text-decoration:none;">vaniinfotechvit@gmail.com</a>
+            </p>
+            <a href="contact.html" class="btn btn-primary btn-sm btn-block">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div>© 2026 VANI INFOTECH. All rights reserved. Built as a high-performance static website.</div>
+          <div>Coimbatore, Tamil Nadu, India</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Action Button -->
+    <a href="https://wa.me/919150999566" target="_blank" rel="noopener noreferrer" class="floating-whatsapp-btn" title="Chat directly on WhatsApp" aria-label="Chat directly on WhatsApp">
+      <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Master Vanilla JS -->
+    <script type="module" src="./js/script.js"></script>
+  </body>
+</html>

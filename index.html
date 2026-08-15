@@ -1,18 +1,796 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>VANI INFOTECH | Build Skills. Build Your Future.</title>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="shortcut icon" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.svg" />
     <meta name="description" content="VANI INFOTECH - Master industry-focused training in Programming, Cybersecurity, Networking, Cloud, Accounting and more in Coimbatore." />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+    <!-- Master CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
   </head>
-  <body class="bg-[#FCF9FB] text-[#1E1425] antialiased selection:bg-[#D80075] selection:text-white font-['Plus_Jakarta_Sans',sans-serif]">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body>
+    <!-- Site Header & Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-container">
+        <!-- Exact Logo Monogram + Typography -->
+        <a href="index.html" class="brand-logo" id="nav-brand-logo">
+          <div class="brand-logo-icon">
+            <img src="logo.svg" alt="Vani Infotech Logo" class="brand-logo-img" width="34" height="34" />
+          </div>
+          <div class="brand-logo-text">
+            <span class="brand-logo-title">VANI</span>
+            <span class="brand-logo-sub">INFOTECH</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation (Home, About, Courses ▾, Contact Us) -->
+        <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+          <a href="index.html" class="nav-link active" id="nav-home">Home</a>
+          <a href="about.html" class="nav-link" id="nav-about">About</a>
+          <div class="nav-item-dropdown">
+            <a href="courses.html" class="nav-link" id="nav-courses">
+              Courses <span class="nav-dropdown-arrow">▼</span>
+            </a>
+            <div class="nav-dropdown-menu">
+              <a href="courses.html?category=programming" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#FDF2F7;color:#D80075;">&lt;/&gt;</div>
+                <div>
+                  <div class="dropdown-item-title">Programming & Software</div>
+                  <div class="dropdown-item-desc">Python, Java, Full Stack, C/C++</div>
+                </div>
+              </a>
+              <a href="courses.html?category=cybersecurity" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#F5F3FF;color:#7C3AED;">🛡️</div>
+                <div>
+                  <div class="dropdown-item-title">Cybersecurity & Networking</div>
+                  <div class="dropdown-item-desc">Ethical Hacking, CCNA, CompTIA</div>
+                </div>
+              </a>
+              <a href="courses.html?category=cloud" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#F0F9FF;color:#0284C7;">☁️</div>
+                <div>
+                  <div class="dropdown-item-title">Cloud & DevOps</div>
+                  <div class="dropdown-item-desc">AWS, Azure, Docker, Kubernetes</div>
+                </div>
+              </a>
+              <a href="courses.html?category=accounting" class="dropdown-item">
+                <div class="dropdown-item-icon" style="background:#ECFDF5;color:#10B981;">📊</div>
+                <div>
+                  <div class="dropdown-item-title">Accounting & Finance</div>
+                  <div class="dropdown-item-desc">Tally Prime, GST, Advanced Excel</div>
+                </div>
+              </a>
+              <div style="border-top: 1px solid var(--border-light); margin-top: 0.5rem; padding-top: 0.5rem;">
+                <a href="courses.html" style="font-size:0.8125rem;font-weight:700;color:var(--primary);display:block;text-align:center;text-decoration:none;">View All 35+ Courses →</a>
+              </div>
+            </div>
+          </div>
+          <a href="contact.html" class="nav-link" id="nav-contact">Contact Us</a>
+        </nav>
+
+        <!-- Right Action Button -->
+        <div class="nav-actions">
+          <a href="courses.html" class="btn btn-primary btn-sm" id="nav-explore-courses-btn">
+            Explore Courses →
+          </a>
+
+          <!-- Hamburger Button (Mobile) -->
+          <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle Menu" type="button">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer & Backdrop -->
+    <div class="mobile-nav-backdrop" id="mobile-nav-backdrop"></div>
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Menu">
+      <div class="brand-logo" style="margin-bottom: 1rem;">
+        <div class="brand-logo-icon">
+          <img src="logo.svg" alt="Vani Infotech Logo" class="brand-logo-img-sm" width="28" height="28" />
+        </div>
+        <div class="brand-logo-text">
+          <span class="brand-logo-title">VANI</span>
+          <span class="brand-logo-sub">INFOTECH</span>
+        </div>
+      </div>
+      <a href="index.html" class="mobile-nav-link active">Home</a>
+      <a href="about.html" class="mobile-nav-link">About</a>
+      <a href="courses.html" class="mobile-nav-link">Courses</a>
+      <a href="categories.html" class="mobile-nav-link">Categories</a>
+      <a href="faq.html" class="mobile-nav-link">FAQ</a>
+      <a href="contact.html" class="mobile-nav-link">Contact Us</a>
+      <div class="mobile-nav-divider"></div>
+      <a href="courses.html" class="btn btn-primary btn-block">Explore Courses →</a>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content">
+      <!-- 1. Hero Section (Exact Match to Screenshot) -->
+      <section class="hero-section" id="hero-section">
+        <div class="container">
+          <div class="hero-grid">
+            <!-- Left Hero Content -->
+            <div>
+              <!-- Pill Tag -->
+              <div class="hero-badge">
+                <span class="hero-badge-dot"></span>
+                <span>Learn Today. Lead Tomorrow.</span>
+              </div>
+
+              <!-- Main Hero Headline -->
+              <h1 class="hero-headline">
+                Build Skills.<br />
+                <span class="text-gradient">Build Your Future.</span>
+              </h1>
+
+              <!-- Subtitle with bolded keywords -->
+              <p class="hero-subtitle">
+                Master the skills that matter with industry-focused training in <strong>Programming</strong>, <strong>Cybersecurity</strong>, <strong>Networking</strong>, <strong>Cloud</strong>, <strong>Accounting</strong> and more.
+              </p>
+
+              <!-- CTA Buttons -->
+              <div class="hero-cta-group">
+                <a href="courses.html" class="btn btn-dark-hero btn-lg" id="hero-explore-courses-btn">
+                  Explore Courses ↗
+                </a>
+                <a href="contact.html" class="btn btn-outline btn-lg" id="hero-talk-expert-btn">
+                  Talk to an Expert →
+                </a>
+              </div>
+
+              <!-- Social Proof: Overlapping Avatars & 1000+ Learners -->
+              <div class="hero-learners-row">
+                <div class="learners-avatar-stack">
+                  <div class="learner-avatar">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                  </div>
+                  <div class="learner-avatar">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                  </div>
+                  <div class="learner-avatar">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                  </div>
+                  <div class="learner-avatar">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                  </div>
+                  <div class="learner-avatar learner-avatar-plus">+</div>
+                </div>
+                <div class="learners-text">
+                  <span class="learners-count">1000+ Learners</span>
+                  <span class="learners-sub">Growing their careers with us</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Hero 3D Mockup Visual with Floating Cards -->
+            <div class="hero-visual-wrapper">
+              <!-- Ambient Rings Background -->
+              <div class="hero-rings-bg">
+                <div class="hero-ring hero-ring-1"></div>
+                <div class="hero-ring hero-ring-2"></div>
+                <div class="hero-ring hero-ring-3"></div>
+              </div>
+
+              <!-- Ambient Floating Code Symbols -->
+              <div class="hero-code-tag hero-code-tag-1">&lt;/&gt;</div>
+              <div class="hero-code-tag hero-code-tag-2">{ }</div>
+
+              <!-- Top-Left Floating Badge: 10+ Programming Courses -->
+              <div class="floating-badge floating-badge-top-left">
+                <div class="floating-badge-icon floating-badge-icon-dark">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                </div>
+                <div class="floating-badge-info">
+                  <span class="floating-badge-val">10+</span>
+                  <span class="floating-badge-lbl">Programming Courses</span>
+                </div>
+              </div>
+
+              <!-- Main Center Card: Career Path -->
+              <div class="hero-center-card" id="hero-feature-card">
+                <div class="center-card-header">
+                  <div class="center-card-profile">
+                    <div class="center-card-icon-box">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+                    </div>
+                    <div class="center-card-meta">
+                      <span class="center-card-tag">YOUR LEARNING</span>
+                      <span class="center-card-title">Career Path</span>
+                    </div>
+                  </div>
+                  <button class="center-card-options-btn" aria-label="Options">•••</button>
+                </div>
+
+                <!-- Progress Track -->
+                <div class="center-card-progress-section">
+                  <div class="center-card-progress-header">
+                    <span>Course Progress</span>
+                  </div>
+                  <div class="progress-track-custom">
+                    <div class="progress-fill-custom" style="width: 85%;"></div>
+                  </div>
+                </div>
+
+                <!-- Modules List -->
+                <div class="center-card-modules">
+                  <div class="card-module-item">
+                    <div class="card-module-left">
+                      <div class="card-module-icon card-module-icon-code">
+                        &lt;/&gt;
+                      </div>
+                      <div>
+                        <div class="card-module-title">Full Stack Development</div>
+                        <div class="card-module-sub">24 Modules</div>
+                      </div>
+                    </div>
+                    <div class="card-module-badge-check">✓</div>
+                  </div>
+
+                  <div class="card-module-item">
+                    <div class="card-module-left">
+                      <div class="card-module-icon card-module-icon-shield">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                      </div>
+                      <div>
+                        <div class="card-module-title">Cyber Security</div>
+                        <div class="card-module-sub">18 Modules</div>
+                      </div>
+                    </div>
+                    <div class="card-module-arrow">→</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Floating Badge: Cyber Security -->
+              <div class="floating-badge floating-badge-right">
+                <div class="floating-badge-icon floating-badge-icon-magenta">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                </div>
+                <div class="floating-badge-info">
+                  <span class="floating-badge-val">Cyber Security</span>
+                  <span class="floating-badge-lbl">Learn. Practice. Protect.</span>
+                </div>
+              </div>
+
+              <!-- Bottom-Left Floating Badge: 95% Skill Growth -->
+              <div class="floating-badge floating-badge-bottom-left">
+                <div class="floating-badge-icon floating-badge-icon-pink">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                </div>
+                <div class="floating-badge-info">
+                  <span class="floating-badge-val">95%</span>
+                  <span class="floating-badge-lbl">Skill Growth</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Bottom Stats Bar (Bento Strip) -->
+          <div class="stats-floating-section" id="stats-section">
+            <div class="stats-floating-card">
+              <div class="stats-floating-grid">
+                <div class="stat-floating-item">
+                  <div class="stat-floating-icon-box">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                  </div>
+                  <div class="stat-floating-content">
+                    <div class="stat-floating-number">30</div>
+                    <div class="stat-floating-label">Courses</div>
+                  </div>
+                </div>
+
+                <div class="stat-floating-item">
+                  <div class="stat-floating-icon-box">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                  </div>
+                  <div class="stat-floating-content">
+                    <div class="stat-floating-number">1,000+</div>
+                    <div class="stat-floating-label">Learners</div>
+                  </div>
+                </div>
+
+                <div class="stat-floating-item">
+                  <div class="stat-floating-icon-box">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                  </div>
+                  <div class="stat-floating-content">
+                    <div class="stat-floating-number">15+</div>
+                    <div class="stat-floating-label">Years Experience</div>
+                  </div>
+                </div>
+
+                <div class="stat-floating-item">
+                  <div class="stat-floating-icon-box">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                  </div>
+                  <div class="stat-floating-content">
+                    <div class="stat-floating-number">100%</div>
+                    <div class="stat-floating-label">Practical Training</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Learning Domains / Categories -->
+      <section class="section section-bg-white" id="categories-overview">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-eyebrow">Career Learning Tracks</div>
+            <h2 class="section-title">Explore High-Growth Tech Domains</h2>
+            <p class="section-desc">
+              Choose from 5 specialized learning pathways structured to take you from foundational principles to job-ready expertise.
+            </p>
+          </div>
+
+          <div class="grid-cards-3">
+            <div class="category-card" id="cat-computer">
+              <div>
+                <div class="category-card-icon">💻</div>
+                <h3 style="font-family:var(--font-heading);font-size:1.25rem;font-weight:800;margin-bottom:0.5rem;">Computer Basics & Office</h3>
+                <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.5;margin-bottom:1rem;">
+                  Computer Basics, MS Word, MS Excel, MS PowerPoint, and the complete MS Office suite.
+                </p>
+              </div>
+              <a href="courses.html?category=computer" class="btn btn-outline btn-sm">Explore 5 Courses →</a>
+            </div>
+
+            <div class="category-card" id="cat-programming">
+              <div>
+                <div class="category-card-icon">⚡</div>
+                <h3 style="font-family:var(--font-heading);font-size:1.25rem;font-weight:800;margin-bottom:0.5rem;">Programming & Development</h3>
+                <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.5;margin-bottom:1rem;">
+                  C, C++, Java, Python, .NET, PHP Backend, Full Stack Dev, SQL, Cybersecurity & Ethical Hacking.
+                </p>
+              </div>
+              <a href="courses.html?category=programming" class="btn btn-outline btn-sm">Explore 10 Courses →</a>
+            </div>
+
+            <div class="category-card" id="cat-security">
+              <div>
+                <div class="category-card-icon">🛡️</div>
+                <h3 style="font-family:var(--font-heading);font-size:1.25rem;font-weight:800;margin-bottom:0.5rem;">Networking & Security</h3>
+                <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.5;margin-bottom:1rem;">
+                  Cisco CCNA Prep, Ethical Hacking Basics, Network Administration & Cloud Security defense.
+                </p>
+              </div>
+              <a href="courses.html?category=networking" class="btn btn-outline btn-sm">Explore 5 Courses →</a>
+            </div>
+
+            <div class="category-card" id="cat-accounting">
+              <div>
+                <div class="category-card-icon">📊</div>
+                <h3 style="font-family:var(--font-heading);font-size:1.25rem;font-weight:800;margin-bottom:0.5rem;">Accounting & Finance</h3>
+                <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.5;margin-bottom:1rem;">
+                  Tally Prime, Tally ERP 9, GST Training & Filing, Financial Accounting & Excel for Accountants.
+                </p>
+              </div>
+              <a href="courses.html?category=accounting" class="btn btn-outline btn-sm">Explore 6 Courses →</a>
+            </div>
+
+            <div class="category-card" id="cat-cloud">
+              <div>
+                <div class="category-card-icon">☁️</div>
+                <h3 style="font-family:var(--font-heading);font-size:1.25rem;font-weight:800;margin-bottom:0.5rem;">Cloud & DevOps</h3>
+                <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.5;margin-bottom:1rem;">
+                  AWS Cloud Architecture, Microsoft Azure Basics, DevOps CI/CD Pipelines & MLOps workflows.
+                </p>
+              </div>
+              <a href="courses.html?category=cloud" class="btn btn-outline btn-sm">Explore 4 Courses →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Featured Popular Courses -->
+      <section class="section section-bg-subtle" id="popular-courses">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-eyebrow">Trending Courses</div>
+            <h2 class="section-title">Popular Job-Ready Programs</h2>
+            <p class="section-desc">Hand-picked by hiring partners and industry professionals.</p>
+          </div>
+
+          <div class="grid-cards-3">
+            <!-- Python Card -->
+            <div class="card course-card">
+              <div class="course-card-header">
+                <span class="badge badge-magenta">Programming</span>
+              </div>
+              <h3 class="course-card-title">Python Programming</h3>
+              <p class="course-card-desc">From fundamentals to OOP, web scraping, data handling, and automation scripting.</p>
+              <div class="course-card-meta">
+                <span class="course-card-meta-item">⏱ 10 Weeks</span>
+                <span class="course-card-meta-item">📚 16 Modules</span>
+                <span class="course-card-meta-item">👥 510 Students</span>
+              </div>
+              <div class="course-card-footer">
+                <a href="course-details.html?course=python-programming" class="btn btn-primary btn-sm" style="width:100%;text-align:center;justify-content:center;">View Course →</a>
+              </div>
+            </div>
+
+            <!-- Java Card -->
+            <div class="card course-card">
+              <div class="course-card-header">
+                <span class="badge badge-magenta">Programming</span>
+              </div>
+              <h3 class="course-card-title">Java Programming</h3>
+              <p class="course-card-desc">Core Java mastery covering JVM internals, OOP principles, Collections, and JDBC.</p>
+              <div class="course-card-meta">
+                <span class="course-card-meta-item">⏱ 10 Weeks</span>
+                <span class="course-card-meta-item">📚 16 Modules</span>
+                <span class="course-card-meta-item">👥 420 Students</span>
+              </div>
+              <div class="course-card-footer">
+                <a href="course-details.html?course=java-programming" class="btn btn-primary btn-sm" style="width:100%;text-align:center;justify-content:center;">View Course →</a>
+              </div>
+            </div>
+
+            <!-- Tally Prime Card -->
+            <div class="card course-card">
+              <div class="course-card-header">
+                <span class="badge badge-emerald">Accounting</span>
+              </div>
+              <h3 class="course-card-title">Tally Prime with GST</h3>
+              <p class="course-card-desc">Company creation, ledger architecture, inventory management, and balance sheets.</p>
+              <div class="course-card-meta">
+                <span class="course-card-meta-item">⏱ 8 Weeks</span>
+                <span class="course-card-meta-item">📚 14 Modules</span>
+                <span class="course-card-meta-item">👥 560 Students</span>
+              </div>
+              <div class="course-card-footer">
+                <a href="course-details.html?course=tally-prime" class="btn btn-primary btn-sm" style="width:100%;text-align:center;justify-content:center;">View Course →</a>
+              </div>
+            </div>
+          </div>
+
+          <div style="text-align:center;margin-top:2.5rem;">
+            <a href="courses.html" class="btn btn-outline btn-lg">View All 30 Courses →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Learning Process -->
+      <section class="section section-bg-white" id="learning-process">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-eyebrow">Proven 4-Step Methodology</div>
+            <h2 class="section-title">How You Learn At Vani Infotech</h2>
+            <p class="section-desc">Designed to bridge the gap between academic theory and industry reality.</p>
+          </div>
+
+          <div class="grid-cards-4">
+            <div class="card" style="text-align:center;">
+              <div style="font-family:var(--font-heading);font-size:2rem;font-weight:900;color:var(--primary);margin-bottom:0.5rem;">01</div>
+              <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:800;margin-bottom:0.5rem;">Core Foundations</h3>
+              <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.5;">Master fundamental theory and core concepts under personal mentor supervision.</p>
+            </div>
+
+            <div class="card" style="text-align:center;">
+              <div style="font-family:var(--font-heading);font-size:2rem;font-weight:900;color:var(--primary);margin-bottom:0.5rem;">02</div>
+              <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:800;margin-bottom:0.5rem;">Hands-on Lab Coding</h3>
+              <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.5;">Spend 80% of your time executing practical code exercises and debug drills.</p>
+            </div>
+
+            <div class="card" style="text-align:center;">
+              <div style="font-family:var(--font-heading);font-size:2rem;font-weight:900;color:var(--primary);margin-bottom:0.5rem;">03</div>
+              <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:800;margin-bottom:0.5rem;">Capstone Projects</h3>
+              <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.5;">Build complete, portfolio-ready applications tested against industry standards.</p>
+            </div>
+
+            <div class="card" style="text-align:center;">
+              <div style="font-family:var(--font-heading);font-size:2rem;font-weight:900;color:var(--primary);margin-bottom:0.5rem;">04</div>
+              <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:800;margin-bottom:0.5rem;">Certification & Career</h3>
+              <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.5;">Receive your accredited certificate, mock interviews, and resume assistance.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Success Stories / Testimonials -->
+      <section class="section" id="success-stories" style="background:var(--bg-subtle);">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-eyebrow">SUCCESS STORIES</div>
+            <h2 class="section-title">REAL STUDENTS. REAL CAREERS.</h2>
+            <p class="section-desc">
+              Real students. Real careers launched by women, for women — empowering students with individual attention and job-ready skills at Vani Infotech.
+            </p>
+          </div>
+
+          <div class="grid-cards-3">
+            <!-- Priya K. Card -->
+            <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;padding:1.75rem;background:#ffffff;border:1px solid var(--border-light);box-shadow:var(--shadow-sm);position:relative;">
+              <div style="position:absolute;top:1.25rem;right:1.25rem;font-size:2.25rem;line-height:1;color:var(--primary);opacity:0.15;font-family:serif;">“</div>
+              
+              <div>
+                <div style="display:flex;align-items:center;gap:0.875rem;margin-bottom:1rem;">
+                  <div style="width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg, #4f46e5, #06b6d4);color:#ffffff;font-weight:800;font-size:1.05rem;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(79,70,229,0.25);">
+                    PK
+                  </div>
+                  <div>
+                    <h3 style="font-family:var(--font-heading);font-size:1.1rem;font-weight:800;margin:0;color:var(--text-main);">
+                      Priya K.
+                    </h3>
+                    <div style="display:flex;align-items:center;gap:0.4rem;margin-top:0.2rem;flex-wrap:wrap;">
+                      <span class="badge badge-primary" style="font-size:0.7rem;padding:0.15rem 0.45rem;">Tally Graduate</span>
+                      <span style="font-size:0.75rem;color:var(--text-muted);display:flex;align-items:center;gap:0.2rem;">
+                        <i class="bi bi-geo-alt"></i> Gandhimaanagar
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <div style="margin-bottom:1rem;display:inline-block;background:var(--bg-subtle);border-radius:4px;padding:0.2rem 0.55rem;font-size:0.75rem;font-weight:700;color:var(--primary);">
+                  Course: MS Office + Tally
+                </div>
+
+                <p style="font-size:0.9375rem;color:var(--text-main);line-height:1.6;font-style:italic;">
+                  "As a homemaker returning after 8 years, I was nervous. The women trainers made me comfortable. MS Office + Tally done — now working as an accountant."
+                </p>
+              </div>
+
+              <div style="margin-top:1.25rem;padding-top:0.875rem;border-top:1px dashed var(--border-light);display:flex;align-items:center;justify-content:space-between;font-size:0.75rem;color:var(--accent-emerald);font-weight:700;">
+                <span>⭐ Verified Graduate</span>
+                <span>Accountant Placement</span>
+              </div>
+            </div>
+
+            <!-- Sneha R. Card -->
+            <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;padding:1.75rem;background:#ffffff;border:1px solid var(--border-light);box-shadow:var(--shadow-sm);position:relative;">
+              <div style="position:absolute;top:1.25rem;right:1.25rem;font-size:2.25rem;line-height:1;color:var(--primary);opacity:0.15;font-family:serif;">“</div>
+              
+              <div>
+                <div style="display:flex;align-items:center;gap:0.875rem;margin-bottom:1rem;">
+                  <div style="width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg, #059669, #10b981);color:#ffffff;font-weight:800;font-size:1.05rem;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(5,150,105,0.25);">
+                    SR
+                  </div>
+                  <div>
+                    <h3 style="font-family:var(--font-heading);font-size:1.1rem;font-weight:800;margin:0;color:var(--text-main);">
+                      Sneha R.
+                    </h3>
+                    <div style="display:flex;align-items:center;gap:0.4rem;margin-top:0.2rem;flex-wrap:wrap;">
+                      <span class="badge badge-emerald" style="font-size:0.7rem;padding:0.15rem 0.45rem;">Python Full Stack</span>
+                      <span style="font-size:0.75rem;color:var(--text-muted);display:flex;align-items:center;gap:0.2rem;">
+                        <i class="bi bi-geo-alt"></i> Peelamedu
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <div style="margin-bottom:1rem;display:inline-block;background:var(--bg-subtle);border-radius:4px;padding:0.2rem 0.55rem;font-size:0.75rem;font-weight:700;color:var(--accent-emerald);">
+                  Course: Python Full Stack
+                </div>
+
+                <p style="font-size:0.9375rem;color:var(--text-main);line-height:1.6;font-style:italic;">
+                  "My parents wanted female staff for my Python training. Vani was perfect. Personal attention helped me crack my first developer interview!"
+                </p>
+              </div>
+
+              <div style="margin-top:1.25rem;padding-top:0.875rem;border-top:1px dashed var(--border-light);display:flex;align-items:center;justify-content:space-between;font-size:0.75rem;color:var(--primary);font-weight:700;">
+                <span>⭐ Verified Graduate</span>
+                <span>Developer Interview Cracker</span>
+              </div>
+            </div>
+
+            <!-- Anitha M. Card -->
+            <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;padding:1.75rem;background:#ffffff;border:1px solid var(--border-light);box-shadow:var(--shadow-sm);position:relative;">
+              <div style="position:absolute;top:1.25rem;right:1.25rem;font-size:2.25rem;line-height:1;color:var(--primary);opacity:0.15;font-family:serif;">“</div>
+              
+              <div>
+                <div style="display:flex;align-items:center;gap:0.875rem;margin-bottom:1rem;">
+                  <div style="width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg, #d97706, #f59e0b);color:#ffffff;font-weight:800;font-size:1.05rem;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(217,119,6,0.25);">
+                    AM
+                  </div>
+                  <div>
+                    <h3 style="font-family:var(--font-heading);font-size:1.1rem;font-weight:800;margin:0;color:var(--text-main);">
+                      Anitha M.
+                    </h3>
+                    <div style="display:flex;align-items:center;gap:0.4rem;margin-top:0.2rem;flex-wrap:wrap;">
+                      <span class="badge badge-amber" style="font-size:0.7rem;padding:0.15rem 0.45rem;">Design & Excel</span>
+                      <span style="font-size:0.75rem;color:var(--text-muted);display:flex;align-items:center;gap:0.2rem;">
+                        <i class="bi bi-geo-alt"></i> Peelamedu
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <div style="margin-bottom:1rem;display:inline-block;background:var(--bg-subtle);border-radius:4px;padding:0.2rem 0.55rem;font-size:0.75rem;font-weight:700;color:var(--accent-amber);">
+                  Course: Photoshop + Excel
+                </div>
+
+                <p style="font-size:0.9375rem;color:var(--text-main);line-height:1.6;font-style:italic;">
+                  "I run a boutique and needed Photoshop + Excel. Flexible timings and patient instructors made it possible without disturbing my schedule."
+                </p>
+              </div>
+
+              <div style="margin-top:1.25rem;padding-top:0.875rem;border-top:1px dashed var(--border-light);display:flex;align-items:center;justify-content:space-between;font-size:0.75rem;color:var(--accent-amber);font-weight:700;">
+                <span>⭐ Verified Graduate</span>
+                <span>Boutique Business Upskill</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FAQ Preview -->
+      <section class="section section-bg-white" id="home-faq">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-eyebrow">Common Questions</div>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-desc">Everything you need to know about our training programs and admissions.</p>
+          </div>
+
+          <div class="faq-container">
+            <div class="faq-item open">
+              <button class="faq-question" type="button">
+                <span>Are the classes conducted in-person or online?</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">
+                  We offer both direct classroom training at our Gandhimaanagar, Peelamedu (North), Coimbatore center with dedicated high-spec PC workstations, as well as live interactive online instructor-led batches.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                <span>Do I receive a certificate upon course completion?</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">
+                  Yes! Upon completing your modules and passing your capstone project review, you receive an official, verifiable VANI INFOTECH Course Completion Certificate.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                <span>Can I pay course fees in installments?</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">
+                  Yes, for multi-month master programs (like Full Stack, Cyber Security, and Cloud), we offer convenient 2-part and 3-part installment plans with zero hidden charges.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div style="text-align:center;margin-top:2rem;">
+            <a href="faq.html" class="btn btn-outline btn-sm">Read All FAQs →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Page Booster (HOME Mandatory) -->
+      <section class="container">
+        <div class="page-booster" id="home-page-booster">
+          <div class="page-booster-inner">
+            <h2 class="page-booster-title">Start Learning Today</h2>
+            <p class="page-booster-desc">
+              Join thousands of successful graduates who built in-demand technical skills at Vani Infotech. Speak to an academic mentor today or explore our 30+ programs.
+            </p>
+            <div class="page-booster-actions">
+              <a href="courses.html" class="btn btn-primary btn-lg" id="booster-browse-courses">
+                Browse All Courses →
+              </a>
+              <a href="register.html" class="btn btn-outline-white btn-lg" id="booster-enroll-now">
+                Enroll Now
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer" id="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand-logo">
+              <div class="brand-logo-icon">
+                <img src="logo.svg" alt="Vani Infotech Logo" class="brand-logo-img" width="34" height="34" style="background:#ffffff;padding:2px;border-radius:6px;" />
+              </div>
+              <div class="brand-logo-text">
+                <span class="brand-logo-title" style="color:#ffffff;">VANI <span style="color:var(--primary);">INFOTECH</span></span>
+                <span class="brand-logo-sub" style="color:rgba(255,255,255,0.6);">Coimbatore, India</span>
+              </div>
+            </div>
+            <p class="footer-brand-desc">
+              Empowering students and professionals with industry-ready technical education, hands-on labs, and recognized certifications since 2010.
+            </p>
+            <a href="https://maps.google.com/?q=Gandhimaanagar+Peelamedu+Coimbatore" target="_blank" rel="noopener noreferrer" style="font-size:0.875rem;color:rgba(255,255,255,0.75);margin-bottom:1rem;display:inline-block;text-decoration:none;transition:color 0.15s ease;" onmouseover="this.style.color='#ffffff'" onmouseout="this.style.color='rgba(255,255,255,0.75)'" title="Navigate to Vani Infotech in Google Maps">
+              📍 Gandhimaanagar, Peelamedu (North), Coimbatore, Tamil Nadu, India ↗
+            </a>
+            
+            <!-- Social Media & Messaging Links -->
+            <div class="footer-social-links">
+              <a href="https://www.instagram.com/vani_infotech_vit?igsh=NHo0dHRhcG0ycXl1" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-instagram" title="Follow us on Instagram" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/vani-infotech-01303a370/" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-linkedin" title="Connect on LinkedIn" aria-label="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="https://www.youtube.com/@vaniinfotechvit" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-youtube" title="Watch on YouTube" aria-label="YouTube">
+                <i class="bi bi-youtube"></i>
+              </a>
+              <a href="https://wa.me/919150999566" target="_blank" rel="noopener noreferrer" class="footer-social-btn btn-whatsapp" title="Chat on WhatsApp" aria-label="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Navigation</h4>
+            <ul class="footer-links">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="courses.html" class="footer-link">All Courses</a></li>
+              <li><a href="categories.html" class="footer-link">Learning Tracks</a></li>
+              <li><a href="register.html" class="footer-link">Course Enrollment</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Company</h4>
+            <ul class="footer-links">
+              <li><a href="about.html" class="footer-link">About Us</a></li>
+              <li><a href="faq.html" class="footer-link">FAQ & Help</a></li>
+              <li><a href="contact.html" class="footer-link">Contact Support</a></li>
+              <li><a href="register.html" class="footer-link">New Enrollment</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Contact Us</h4>
+            <p style="font-size:0.875rem;color:rgba(255,255,255,0.7);margin-bottom:0.75rem;">
+              📞 <a href="tel:+919150999566" style="color:inherit;text-decoration:none;">+91 91509 99566</a>
+            </p>
+            <p style="font-size:0.875rem;color:rgba(255,255,255,0.7);margin-bottom:1rem;">
+              ✉️ <a href="mailto:vaniinfotechvit@gmail.com" style="color:inherit;text-decoration:none;">vaniinfotechvit@gmail.com</a>
+            </p>
+            <a href="contact.html" class="btn btn-primary btn-sm btn-block">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div>© 2026 VANI INFOTECH. All rights reserved. Built as a high-performance static website.</div>
+          <div>Coimbatore, Tamil Nadu, India</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Action Button -->
+    <a href="https://wa.me/919150999566" target="_blank" rel="noopener noreferrer" class="floating-whatsapp-btn" title="Chat directly on WhatsApp" aria-label="Chat directly on WhatsApp">
+      <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Master Vanilla JS -->
+    <script type="module" src="./js/script.js"></script>
   </body>
 </html>
