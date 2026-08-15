@@ -18,7 +18,6 @@ export default defineConfig(() => {
           courses: path.resolve(__dirname, 'courses.html'),
           courseDetails: path.resolve(__dirname, 'course-details.html'),
           categories: path.resolve(__dirname, 'categories.html'),
-          projects: path.resolve(__dirname, 'projects.html'),
           about: path.resolve(__dirname, 'about.html'),
           faq: path.resolve(__dirname, 'faq.html'),
           contact: path.resolve(__dirname, 'contact.html'),
